@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0.0",
+  "product_name": "家庭健康管理体检报告 OCR",
+  "processing_location": "local_device_only",
+  "intended_uses": [
+    "reduce_manual_entry_of_examination_indicators",
+    "health_information_management",
+    "user_confirmed_structured_data_handoff"
+  ],
+  "prohibited_uses": [
+    "medical_diagnosis",
+    "replace_original_medical_report",
+    "replace_doctor_or_medical_institution",
+    "unconfirmed_value_triggers_high_risk_conclusion",
+    "silent_medical_value_correction",
+    "external_processing_of_real_reports"
+  ],
+  "confirmation_required_before_persistence": true,
+  "product_complete": false
+}
+

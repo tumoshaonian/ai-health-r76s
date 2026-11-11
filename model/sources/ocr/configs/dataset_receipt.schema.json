@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0.0",
+  "description": "Fail-closed contract for commercially authorized real deidentified reports.",
+  "required_fields": [
+    "dataset_id",
+    "provider",
+    "report_types",
+    "institution_scope",
+    "date_range",
+    "sample_count",
+    "files",
+    "annotation_files",
+    "deidentified",
+    "synthetic",
+    "source_classification",
+    "commercial_product_development_allowed",
+    "training_or_finetuning_allowed",
+    "validation_allowed",
+    "derivative_model_deployment_allowed",
+    "model_weight_retention_allowed",
+    "data_retention_and_deletion",
+    "geographic_and_purpose_restrictions",
+    "legal_or_responsible_approval",
+    "medical_or_business_approval",
+    "split_manifest",
+    "independent_validation_frozen"
+  ],
+  "permanently_excluded_dataset_identifiers": ["CHARLS"],
+  "allowed_source_classifications": ["direct_authorized_provider", "licensed_vendor"],
+  "approval_required_fields": ["name", "role", "approved_at", "evidence_reference"],
+  "split_values": ["development", "development_test", "independent_validation"],
+  "notes": [
+    "All listed files are SHA-256 bound; renaming cannot change their identity.",
+    "Independent validation data cannot be used for tuning, dictionary changes, or thresholds.",
+    "A valid receipt is necessary but does not itself constitute final legal approval."
+  ]
+}

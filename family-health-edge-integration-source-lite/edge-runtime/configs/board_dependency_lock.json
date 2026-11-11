@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0.0",
+  "sdk_version": "4.0.11",
+  "sdk_source": "vendor-yucheng-sdk2",
+  "architecture": "WATCH_BLE_TO_ANDROID_BOARD_ONLY",
+  "native_abi": "arm64-v8a",
+  "files": [
+    {
+      "path": "vendor-yucheng-sdk2/插件/libs/AliAgent-release-4.2.1-202311171608.aar",
+      "sha256": "a314e1e01296a2e1018def4ffb06b55b4d037d6ddb12f5b4399b75e185f1490a",
+      "bytes": 119086
+    },
+    {
+      "path": "vendor-yucheng-sdk2/插件/libs/BmpConvert_V1.6.0_10604-release.aar",
+      "sha256": "8b5e6661b18eb39ac11f48caaee29c54fff07213455e8c6b06a3b8bc903dcca3",
+      "bytes": 621480
+    },
+    {
+      "path": "vendor-yucheng-sdk2/插件/libs/jl_bt_ota_V1.10.0_10932-release.aar",
+      "sha256": "7b0671e4f98b39537ed1a0701fcd0aecd16c17eebc43468fa58f17af0e84ee15",
+      "bytes": 263862
+    },
+    {
+      "path": "vendor-yucheng-sdk2/插件/libs/jl_rcsp_V0.7.2_527-release.aar",
+      "sha256": "0cbb1d46bcfda8f6d2b7a68d805c88dc4f543a4890fc2537e9aa76d0f93857b2",
+      "bytes": 584916
+    },
+    {
+      "path": "vendor-yucheng-sdk2/插件/libs/JL_Watch_V1.13.1_11214-release.aar",
+      "sha256": "7b63de70139ae92af67e74feffedc044a383cdda31914344eb3318bf41d5de6e",
+      "bytes": 1189801
+    },
+    {
+      "path": "vendor-yucheng-sdk2/插件/libs/ycbtsdk-release-4.0.11.aar",
+      "sha256": "2251c25762d7e94c911c4a321b21feed6fd5675464f87fdc83403a90a9ef64b3",
+      "bytes": 354218
+    },
+    {
+      "path": "vendor-yucheng-sdk2/插件/libs/arm64-v8a/libEcgAnaly.so",
+      "sha256": "eeacdb9e686d7bc2afe9d40901ba694cc33db18bed3fbea8cdba7bc1e93553e1",
+      "bytes": 476152
+    },
+    {
+      "path": "vendor-yucheng-sdk2/插件/libs/arm64-v8a/libRtkAesJni.so",
+      "sha256": "8f1310eeb4b697ac6e56bbac92ab81c56165a53ac66144cdd1e781aa05c03314",
+      "bytes": 22432
+    },
+    {
+      "path": "vendor-yucheng-sdk2/demo/YCBleSdkDemo/app/libs/rtk-bbpro-core-1.6.1.jar",
+      "sha256": "52c1192fc50fb19777072dab94234bc7c2877efad6ee05db496a7a0bcdc73bf4",
+      "bytes": 23253
+    },
+    {
+      "path": "vendor-yucheng-sdk2/demo/YCBleSdkDemo/app/libs/rtk-core-1.2.1.jar",
+      "sha256": "7a2db800a79f20355c135efc11f9c57e0e91f3247b381309b3211f3dc88490c1",
+      "bytes": 172598
+    },
+    {
+      "path": "vendor-yucheng-sdk2/demo/YCBleSdkDemo/app/libs/rtk-dfu-3.3.8.jar",
+      "sha256": "11d1e326c919b8fe8c407d38e1b6fe822ff50382799b9c852e00b5f2cd33caa7",
+      "bytes": 505408
+    }
+  ],
+  "direct_dependencies": [
+    {
+      "coordinate": "com.google.code.gson:gson:2.10",
+      "license": "Apache-2.0",
+      "usage": "runtime"
+    },
+    {
+      "coordinate": "org.greenrobot:eventbus:3.3.1",
+      "license": "Apache-2.0",
+      "usage": "vendor_runtime"
+    },
+    {
+      "coordinate": "com.squareup.okhttp3:okhttp:4.12.0",
+      "license": "Apache-2.0",
+      "usage": "vendor_runtime"
+    },
+    {
+      "coordinate": "org.eclipse.paho:org.eclipse.paho.client.mqttv3:1.1.0",
+      "license": "EPL-1.0 OR EDL-1.0",
+      "usage": "vendor_runtime"
+    },
+    {
+      "coordinate": "com.android.tools:desugar_jdk_libs:2.1.4",
+      "license": "GPL-2.0-with-classpath-exception",
+      "usage": "runtime_desugaring"
+    },
+    {
+      "coordinate": "junit:junit:4.13.2",
+      "license": "EPL-1.0",
+      "usage": "test_only"
+    },
+    {
+      "coordinate": "org.xerial:sqlite-jdbc:3.25.2",
+      "license": "Apache-2.0",
+      "usage": "host_test_only_not_packaged"
+    }
+  ],
+  "commercial_release_approval": false,
+  "note": "Native SDK and transitive libraries retain their existing product approval gates. This file records engineering dependency provenance."
+}

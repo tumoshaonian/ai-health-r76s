@@ -1,0 +1,67 @@
+{
+  "status": "PASS",
+  "scope": "DOCUMENT_REVIEW_ONLY",
+  "checks": {
+    "eight_unique_proposed_interfaces": true,
+    "definitions_match_inventory": true,
+    "claim_body_only_code": true,
+    "initial_setup_has_no_existing_token_requirement": true,
+    "claim_response_loss_has_atomic_short_retry": true,
+    "renewal_and_physical_recovery_documented": true,
+    "network_task_identifier_unified": true,
+    "no_old_candidate_paths": true,
+    "eight_interface_count_consistent": true,
+    "single_multi_and_data_source_rules": true,
+    "current_runtime_scope_distinguished": true,
+    "sixteen_review_items": true,
+    "HEADLESS_API_SUPPLEMENT_PLAN_20261103_fences_balanced": true,
+    "HEADLESS_API_SUPPLEMENT_PLAN_20261103_link_HEADLESS_RULE_REVIEW_20261103.md": true,
+    "HEADLESS_API_SUPPLEMENT_PLAN_20261103_table_0": true,
+    "HEADLESS_API_SUPPLEMENT_PLAN_20261103_table_1": true,
+    "HEADLESS_API_SUPPLEMENT_PLAN_20261103_table_2": true,
+    "HEADLESS_API_SUPPLEMENT_PLAN_20261103_table_3": true,
+    "HEADLESS_API_SUPPLEMENT_PLAN_20261103_table_4": true,
+    "HEADLESS_API_SUPPLEMENT_PLAN_20261103_table_5": true,
+    "HEADLESS_API_SUPPLEMENT_PLAN_20261103_table_6": true,
+    "HEADLESS_API_SUPPLEMENT_PLAN_20261103_table_7": true,
+    "HEADLESS_API_SUPPLEMENT_PLAN_20261103_table_8": true,
+    "HEADLESS_API_SUPPLEMENT_PLAN_20261103_table_9": true,
+    "HEADLESS_API_SUPPLEMENT_PLAN_20261103_table_10": true,
+    "HEADLESS_API_SUPPLEMENT_PLAN_20261103_table_11": true,
+    "HEADLESS_API_SUPPLEMENT_PLAN_20261103_table_12": true,
+    "HEADLESS_API_SUPPLEMENT_PLAN_20261103_table_13": true,
+    "HEADLESS_API_SUPPLEMENT_PLAN_20261103_table_14": true,
+    "HEADLESS_BOX_PENDING_PLAN_20261103_fences_balanced": true,
+    "HEADLESS_BOX_PENDING_PLAN_20261103_link_HEADLESS_API_SUPPLEMENT_PLAN_20261103.md": true,
+    "HEADLESS_BOX_PENDING_PLAN_20261103_link_HEADLESS_RULE_REVIEW_20261103.md": true,
+    "HEADLESS_RULE_REVIEW_20261103_fences_balanced": true,
+    "HEADLESS_RULE_REVIEW_20261103_link_HEADLESS_API_SUPPLEMENT_PLAN_20261103.md": true,
+    "HEADLESS_RULE_REVIEW_20261103_link_HEADLESS_BOX_PENDING_PLAN_20261103.md": true,
+    "HEADLESS_RULE_REVIEW_20261103_table_15": true,
+    "published_contract_unchanged_in_scope": true,
+    "draft_routes_not_in_published_contract": true,
+    "lab_syntax_fix_preserves_delivered_semantics": true
+  },
+  "proposed_endpoints": 8,
+  "review_items": 16,
+  "markdown_tables_checked": 16,
+  "json_examples_parsed": 4,
+  "documents": [
+    {
+      "path": "docs/HEADLESS_API_SUPPLEMENT_PLAN_20261103.md",
+      "sha256": "7391ee57a0cc7bf55a93a7faee8a7c482980f4da7291dbd1ea294879ff902276"
+    },
+    {
+      "path": "docs/HEADLESS_BOX_PENDING_PLAN_20261103.md",
+      "sha256": "0869b0efd4dcceb308a6389621f5efc37da29925b4757aad67057cb7681a3154"
+    },
+    {
+      "path": "docs/HEADLESS_RULE_REVIEW_20261103.md",
+      "sha256": "fc4298e24a88c6769700f31615bdb05bf92ad0c53fda339890972c84590812df"
+    }
+  ],
+  "hardware_verified": false,
+  "runtime_code_changed_by_this_review": false,
+  "published_lab_json_syntax_fixed": true,
+  "published_api_semantics_changed": false
+}

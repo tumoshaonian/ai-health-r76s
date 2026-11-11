@@ -1,0 +1,8 @@
+{
+  "schema_version": "1.0.0",
+  "approval_status": "PENDING_KEY_PROVISIONING_AND_NAMED_APPROVAL",
+  "algorithm": "RSA_SHA256_OPENSSL_DGST",
+  "trusted_public_key_file": null,
+  "trusted_public_key_sha256": null,
+  "private_key_on_device_forbidden": true
+}

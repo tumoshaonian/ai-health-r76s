@@ -1,0 +1,204 @@
+{
+  "schema_version": "1.0.0",
+  "scope": "commercially-authorized China target population product data",
+  "allowed_suffixes": [
+    ".csv"
+  ],
+  "required_roles": [
+    "development",
+    "independent_validation"
+  ],
+  "role_split_values": {
+    "development": [
+      "train",
+      "validation",
+      "test"
+    ],
+    "independent_validation": [
+      "external_center",
+      "temporal_holdout"
+    ]
+  },
+  "required_columns": [
+    "person_id",
+    "split",
+    "source_center",
+    "region",
+    "measurement_date",
+    "age",
+    "gender",
+    "label_ht",
+    "label_dm",
+    "label_heart",
+    "label_stroke",
+    "label_source_ht",
+    "label_source_dm",
+    "label_source_heart",
+    "label_source_stroke"
+  ],
+  "direct_identifier_columns_forbidden": [
+    "name",
+    "full_name",
+    "phone",
+    "mobile",
+    "email",
+    "id_card",
+    "national_id",
+    "passport_number",
+    "home_address",
+    "exact_address"
+  ],
+  "forbidden_synthetic_provenance_columns": [
+    "synthetic_demo_only",
+    "data_origin",
+    "population_profile",
+    "representative_china_microdata",
+    "real_person_records"
+  ],
+  "forbidden_synthetic_person_id_prefixes": [
+    "synth-",
+    "synth_",
+    "synthetic-",
+    "synthetic_",
+    "demo-",
+    "demo_",
+    "mock-",
+    "mock_",
+    "fake-",
+    "fake_"
+  ],
+  "required_nonempty_text_fields": [
+    "person_id",
+    "split",
+    "source_center",
+    "region",
+    "measurement_date",
+    "gender"
+  ],
+  "categorical_fields": {
+    "gender": [
+      "female",
+      "male",
+      "other",
+      "unknown"
+    ]
+  },
+  "label_values": [
+    0,
+    1
+  ],
+  "label_source_values": [
+    "measurement",
+    "diagnosis",
+    "medication",
+    "followup",
+    "composite"
+  ],
+  "numeric_fields": {
+    "age": {
+      "unit": "year",
+      "minimum": 18,
+      "maximum": 120
+    },
+    "height": {
+      "unit": "cm",
+      "minimum": 80,
+      "maximum": 230
+    },
+    "weight": {
+      "unit": "kg",
+      "minimum": 20,
+      "maximum": 350
+    },
+    "bmi": {
+      "unit": "kg/m2",
+      "minimum": 8,
+      "maximum": 80
+    },
+    "waist": {
+      "unit": "cm",
+      "minimum": 30,
+      "maximum": 250
+    },
+    "sbp": {
+      "unit": "mmHg",
+      "minimum": 50,
+      "maximum": 300
+    },
+    "dbp": {
+      "unit": "mmHg",
+      "minimum": 20,
+      "maximum": 200
+    },
+    "glucose": {
+      "unit": "mg/dL",
+      "minimum": 20,
+      "maximum": 1000
+    },
+    "hba1c": {
+      "unit": "percent",
+      "minimum": 2,
+      "maximum": 25
+    },
+    "total_cholesterol": {
+      "unit": "mg/dL",
+      "minimum": 30,
+      "maximum": 1000
+    },
+    "hdl": {
+      "unit": "mg/dL",
+      "minimum": 5,
+      "maximum": 250
+    },
+    "ldl": {
+      "unit": "mg/dL",
+      "minimum": 5,
+      "maximum": 800
+    },
+    "triglycerides": {
+      "unit": "mg/dL",
+      "minimum": 10,
+      "maximum": 5000
+    },
+    "creatinine": {
+      "unit": "mg/dL",
+      "minimum": 0.1,
+      "maximum": 30
+    },
+    "bun": {
+      "unit": "mg/dL",
+      "minimum": 1,
+      "maximum": 300
+    },
+    "egfr": {
+      "unit": "mL/min/1.73m2",
+      "minimum": 1,
+      "maximum": 250
+    },
+    "uric_acid": {
+      "unit": "mg/dL",
+      "minimum": 0.5,
+      "maximum": 30
+    },
+    "wbc": {
+      "unit": "10^9/L",
+      "minimum": 0.1,
+      "maximum": 100
+    },
+    "hemoglobin": {
+      "unit": "g/dL",
+      "minimum": 2,
+      "maximum": 25
+    },
+    "platelet": {
+      "unit": "10^9/L",
+      "minimum": 1,
+      "maximum": 2000
+    },
+    "alcohol_days_per_year": {
+      "unit": "day/year",
+      "minimum": 0,
+      "maximum": 365
+    }
+  }
+}

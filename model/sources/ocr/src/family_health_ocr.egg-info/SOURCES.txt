@@ -1,0 +1,9 @@
+README.md
+pyproject.toml
+src/family_health_ocr.egg-info/PKG-INFO
+src/family_health_ocr.egg-info/SOURCES.txt
+src/family_health_ocr.egg-info/dependency_links.txt
+src/family_health_ocr.egg-info/entry_points.txt
+src/family_health_ocr.egg-info/requires.txt
+src/family_health_ocr.egg-info/top_level.txt
+src/health_ocr/__init__.py

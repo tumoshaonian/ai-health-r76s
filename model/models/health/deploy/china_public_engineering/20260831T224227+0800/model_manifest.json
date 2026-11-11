@@ -1,0 +1,86 @@
+{
+  "status": "PASS",
+  "scope": "中国公开CC0数据工程候选 / 健康提示预警 / 非诊断 / 非正式产品模型",
+  "product_model": false,
+  "formal_product_training": false,
+  "clinical_diagnosis": false,
+  "source_report": "reports/china_public_engineering_latest.json",
+  "source_report_sha256": "3acd07983c0af79d5a83c842b593d76d5945251d131f26a098f1711c3ad8e705",
+  "run_id": "20260831T224227+0800",
+  "models": {
+    "dm": {
+      "status": "PASS",
+      "task": "dm",
+      "features": [
+        "age",
+        "gender",
+        "height",
+        "weight",
+        "bmi",
+        "sbp",
+        "dbp",
+        "glucose",
+        "total_cholesterol",
+        "hdl",
+        "ldl",
+        "triglycerides",
+        "creatinine",
+        "bun",
+        "smoking_current"
+      ],
+      "checkpoint": "checkpoints/china_public_engineering/20260831T224227+0800/dm.joblib",
+      "checkpoint_sha256": "1d90724c58338d7ce90e87405e862b0a3563738348922b0b07a9e6479268f918",
+      "onnx_file": "deploy/china_public_engineering/20260831T224227+0800/dm.onnx",
+      "onnx_sha256": "5d26b46ebe5b6fb455ecbe2c29c93d0006b5ce01bc098b0725f16839721c05d1",
+      "onnx_bytes": 167058,
+      "checker": "PASS",
+      "test_alignment": {
+        "status": "PASS",
+        "samples": 24097,
+        "raw_max_abs_error": 4.172325134277344e-07,
+        "calibrated_max_abs_error": 1.6928280043293498e-06,
+        "threshold_decision_agreement": 1.0
+      },
+      "external_alignment": {
+        "status": "PASS",
+        "samples": 51190,
+        "raw_max_abs_error": 5.960464477539062e-07,
+        "calibrated_max_abs_error": 1.7081593872703138e-06,
+        "threshold_decision_agreement": 1.0
+      }
+    },
+    "ht": {
+      "status": "PASS",
+      "task": "ht",
+      "features": [
+        "age",
+        "gender",
+        "bmi",
+        "sbp",
+        "dbp",
+        "glucose",
+        "total_cholesterol",
+        "creatinine",
+        "uric_acid"
+      ],
+      "checkpoint": "checkpoints/china_public_engineering/20260831T224227+0800/ht.joblib",
+      "checkpoint_sha256": "f6bd67ab5926498884cad8bf9766a74d5b7e7735e043a4d604ce96c4a55ab630",
+      "onnx_file": "deploy/china_public_engineering/20260831T224227+0800/ht.onnx",
+      "onnx_sha256": "5d1d38878917893e76b7e3eecdd4b7cc6979740f21203afefb75d29a3aa16193",
+      "onnx_bytes": 1506,
+      "checker": "PASS",
+      "test_alignment": {
+        "status": "PASS",
+        "samples": 917,
+        "raw_max_abs_error": 8.228089110051684e-08,
+        "calibrated_max_abs_error": 1.4313266405441283e-07,
+        "threshold_decision_agreement": 1.0
+      },
+      "external_alignment": null
+    }
+  },
+  "uncovered_product_tasks": [
+    "heart",
+    "stroke"
+  ]
+}

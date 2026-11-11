@@ -1,0 +1,23 @@
+schema_version: 1.0.0
+scope: synthetic_and_engineering_only
+max_image_pixels: 40000000
+min_width: 320
+min_height: 320
+quality:
+  blur_variance_floor: 35.0
+  dark_mean_floor: 35.0
+  overexposed_fraction_ceiling: 0.35
+  clipped_fraction_ceiling: 0.50
+  possible_occlusion_area_fraction_floor: 0.03
+  possible_glare_area_fraction_floor: 0.01
+  possible_glare_area_fraction_ceiling: 0.25
+  colored_markup_fraction_floor: 0.002
+orientation:
+  allowed_quadrants: [0, 90, 180, 270]
+  uncertain_requires_confirmation: true
+perspective:
+  enabled: true
+  uncertain_requires_confirmation: true
+logging:
+  store_images: false
+  store_ocr_text: false

@@ -1,0 +1,132 @@
+openapi: 3.1.0
+info:
+  title: Family Health Edge Device API
+  version: 1.0.0
+  description: Local-only non-diagnostic family health management API.
+servers:
+  - url: http://127.0.0.1:18100
+paths:
+  /v1/health:
+    get:
+      operationId: getHealth
+      responses:
+        "200":
+          description: Process and component status without personal health data.
+  /v1/version:
+    get:
+      operationId: getVersion
+      security: [{localBearer: []}]
+      responses:
+        "200": {description: Version inventory}
+  /v1/health/evaluate:
+    post:
+      operationId: evaluateHealthManagementAttention
+      security: [{localBearer: []}]
+      responses:
+        "200": {description: Non-diagnostic attention messages}
+        "422": {description: Invalid input}
+  /v1/ocr/tasks:
+    post:
+      operationId: createOcrTask
+      security: [{localBearer: []}]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [member_id, image]
+              properties:
+                member_id: {type: string, maxLength: 64}
+                image:
+                  type: object
+                  required: [media_type, data_base64]
+                  properties:
+                    media_type: {type: string, enum: [image/png, image/jpeg]}
+                    data_base64: {type: string, contentEncoding: base64}
+                    sha256: {type: string, pattern: "^[0-9a-f]{64}$"}
+      responses:
+        "202": {description: OCR task accepted; result requires confirmation}
+  /v1/tasks/{task_id}:
+    parameters:
+      - name: task_id
+        in: path
+        required: true
+        schema: {type: string, pattern: "^[0-9a-f]{32}$"}
+      - name: X-Edge-Member-Id
+        in: header
+        required: true
+        description: Opaque member identifier covered by the bearer-token grant.
+        schema: {type: string, pattern: "^[A-Za-z0-9._-]{1,64}$"}
+    get:
+      operationId: getTask
+      security: [{localBearer: []}]
+      responses:
+        "200": {description: Task state}
+        "404": {description: Task not found}
+    delete:
+      operationId: deleteTask
+      security: [{localBearer: []}]
+      responses:
+        "200": {description: Idempotent task cancellation; body reports whether this call changed state}
+  /v1/records/confirm:
+    post:
+      operationId: confirmRecord
+      security: [{localBearer: []}]
+      responses:
+        "200": {description: Confirmed and stored idempotently}
+        "409": {description: Task state conflict}
+  /v1/members/{member_id}/records:
+    parameters:
+      - name: member_id
+        in: path
+        required: true
+        schema: {type: string, pattern: "^[A-Za-z0-9._-]{1,64}$"}
+    get:
+      operationId: listMemberRecords
+      security: [{localBearer: []}]
+      parameters:
+        - name: limit
+          in: query
+          schema: {type: integer, minimum: 1, maximum: 100, default: 100}
+        - name: cursor
+          in: query
+          schema: {type: string, maxLength: 512}
+      responses:
+        "200": {description: Cursor-paginated confirmed records for one authorized member}
+  /v1/members/{member_id}/records/{record_id}:
+    delete:
+      operationId: deleteMemberRecord
+      security: [{localBearer: []}]
+      responses:
+        "200": {description: Idempotent record deletion; body reports whether this call changed state}
+  /v1/members/{member_id}/records/{record_id}/correct:
+    post:
+      operationId: correctMemberRecord
+      security: [{localBearer: []}]
+      responses:
+        "200": {description: Confirmed correction stored with optimistic versioning}
+        "409": {description: Record version conflict}
+  /v1/members/{member_id}/withdraw-consent:
+    post:
+      operationId: withdrawMemberConsent
+      security: [{localBearer: []}]
+      responses:
+        "200": {description: Member records and pending tasks deleted after explicit confirmation}
+components:
+  securitySchemes:
+    localBearer:
+      type: http
+      scheme: bearer
+      bearerFormat: opaque-runtime-token
+x-websocket:
+  path: /v1/asr/stream
+  memberHeader: X-Edge-Member-Id
+  sampleRateHz: 16000
+  channels: 1
+  sampleFormat: s16le
+  maxDurationSeconds: 120
+  clientFramesMustBeMasked: true
+  confirmationRequired: true
+  rawAudioPersisted: false
+  pendingResultPersisted: false

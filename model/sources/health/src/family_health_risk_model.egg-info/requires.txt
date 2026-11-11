@@ -1,0 +1,16 @@
+fastapi<1,>=0.115
+joblib<2,>=1.4
+numpy<3,>=2.0
+onnx<2,>=1.17
+onnxruntime<2,>=1.20
+pandas<3,>=2.2
+pydantic<3,>=2.9
+pyreadstat<2,>=1.2
+scikit-learn<2,>=1.6
+skl2onnx<2,>=1.18
+uvicorn<1,>=0.32
+xgboost<4,>=2.1
+
+[dev]
+pytest<9,>=8.3
+ruff<1,>=0.9

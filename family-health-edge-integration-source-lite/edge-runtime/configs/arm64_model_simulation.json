@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0.0",
+  "scope": "ARM64 engineering simulation only; not RK3566 or product acceptance",
+  "platform": "linux/arm64",
+  "python_version": "3.12",
+  "base_image": "python:3.12.10-slim-bookworm",
+  "wheelhouse": "artifacts/arm64_wheelhouse/py312-locked-1137",
+  "requirements": {
+    "onnxruntime": "1.28.0",
+    "sherpa-onnx": "1.13.7",
+    "sherpa-onnx-core": "1.13.7",
+    "numpy": "2.5.1",
+    "protobuf": "7.35.1",
+    "flatbuffers": "25.12.19",
+    "packaging": "26.2"
+  },
+  "health": {
+    "status": "ENGINEERING_SHADOW_ONLY",
+    "manifest": "健康模型/health-risk-model/deploy/china_public_engineering/20260831T230150+0800/model_manifest.json",
+    "tasks": ["dm", "ht"],
+    "product_model": false,
+    "probability_exposed_to_product": false
+  },
+  "asr": {
+    "status": "ENGINEERING_MODEL_AVAILABLE",
+    "runtime_pin_reason": "sherpa-onnx 1.13.4 produced empty ARM64 output in local S2 simulation; 1.13.7 is the cross-architecture candidate without changing the V2 model",
+    "host_wheelhouse": "artifacts/host_wheelhouse/sherpa-1.13.7",
+    "model_dir": "语音转文字/家庭健康语音转文字_Codex_Goal_Loop/health_asr_codex_loop/models/sherpa/sherpa-onnx-x-asr-960ms-streaming-zipformer-transducer-zh-en-punct-int8-2026-06-05",
+    "model_manifest": "语音转文字/家庭健康语音转文字_Codex_Goal_Loop/health_asr_codex_loop/models/sherpa/model_manifest.json",
+    "sample_wav": "test_wavs/0.wav",
+    "product_accepted": false
+  },
+  "ocr": {
+    "status": "BLOCKED_EXTERNAL",
+    "registry": "OCR/configs/model_registry.json",
+    "onnx_report": "OCR/reports/onnx_alignment.json",
+    "required_before_real_arm64_inference": [
+      "named commercial distribution approval",
+      "registered product ONNX or RKNN artifact"
+    ]
+  }
+}

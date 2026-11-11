@@ -1,0 +1,34 @@
+schema_version: "1.0.0"
+scope_version: "edge-health-management-v1"
+approval_status: "PENDING_NAMED_PRODUCT_AND_LEGAL_APPROVAL"
+product_owner_direction_recorded: true
+product_name: "家庭健康管理提示工具"
+target_device: "RK3576_ANDROID_14_ARM64"
+network_mode: "OFFLINE_LOCAL_FIRST"
+medical_positioning: "NON_DIAGNOSTIC_HEALTH_MANAGEMENT"
+health_runtime: "EXPLAINABLE_RULES_AND_PERSONAL_TRENDS"
+ml_disease_probability_enabled: false
+allowed_outputs:
+  - "指标高于或低于随输入提供的参考范围"
+  - "输入质量、单位、缺失和过期提示"
+  - "个人历史趋势变化"
+  - "健康关注等级"
+  - "复测、观察或咨询专业人员建议"
+prohibited_outputs:
+  - "疾病确诊或排除诊断"
+  - "疾病概率"
+  - "处方、用药调整或治疗方案"
+  - "临床级、医院级或无证据准确率宣传"
+confirmation_required:
+  ocr: true
+  asr: true
+storage:
+  mode: "LOCAL_SQLITE"
+  write_before_confirmation: false
+cloud_sync:
+  enabled: false
+  approval_required_before_enable: true
+minor_data:
+  enabled: false
+  approval_required_before_enable: true
+disclaimer: "本结果仅用于家庭健康管理提示，不构成医疗诊断或治疗建议；如有不适、指标持续异常或紧急情况，请及时咨询专业医疗人员。"

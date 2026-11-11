@@ -1,0 +1,32 @@
+{
+  "schema_version": "2.0.0",
+  "active_target": true,
+  "target": {
+    "soc": "RK3576",
+    "abi": "arm64-v8a",
+    "ram_mib": 4096,
+    "os_family": "Android",
+    "board_sku": null,
+    "android_release": "14",
+    "android_api_level": 34,
+    "security_patch": null,
+    "build_fingerprint": null
+  },
+  "reported_by_hardware_team": {
+    "android_flashed": false,
+    "watch_connection_smoke_observed": false,
+    "independently_verified": false
+  },
+  "hardware_measured": false,
+  "simulated": false,
+  "device_connected": false,
+  "adb_serial": null,
+  "adb_transport": null,
+  "rknpu_driver": null,
+  "rknn_runtime": null,
+  "audio_capture_device": null,
+  "camera_device": null,
+  "preflight_report": null,
+  "preflight_report_sha256": null,
+  "approval_status": "BLOCKED_EXTERNAL_ANDROID_DEVICE_REQUIRED"
+}

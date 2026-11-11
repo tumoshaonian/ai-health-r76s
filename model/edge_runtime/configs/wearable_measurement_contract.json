@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ENGINEERING_FIELDS_IDENTIFIED_HARDWARE_UNVERIFIED",
+  "source": "Yucheng Android SDK 2.0 snapshot / core AAR 4.0.11",
+  "envelope": {
+    "required": [
+      "recordId",
+      "memberId",
+      "deviceId",
+      "metric",
+      "value",
+      "unit",
+      "capturedAt",
+      "source",
+      "quality"
+    ],
+    "capturedAt": "UTC ISO-8601",
+    "missing_value_policy": "UNAVAILABLE_NEVER_ZERO_FILL",
+    "duplicate_policy": "IDEMPOTENT_RECORD_ID"
+  },
+  "metrics": {
+    "heartRate": {
+      "vendor_history_type": "Constants.DATATYPE.Health_HistoryHeart",
+      "vendor_value_key": "heartValue",
+      "vendor_time_key": "heartStartTime",
+      "unit": "bpm",
+      "demo_source_confirmed": true,
+      "real_watch_confirmed": false
+    },
+    "steps": {
+      "vendor_history_type": "Constants.DATATYPE.Health_HistorySport",
+      "vendor_value_key": "sportStep",
+      "vendor_time_key": "sportStartTime",
+      "unit": "count",
+      "demo_source_confirmed": true,
+      "real_watch_confirmed": false
+    },
+    "sleep": {
+      "vendor_history_type": "Constants.DATATYPE.Health_HistorySleep",
+      "vendor_payload_keys": null,
+      "unit": null,
+      "demo_source_confirmed": true,
+      "real_watch_confirmed": false,
+      "status": "BLOCKED_PAYLOAD_SCHEMA_AND_DEVICE_REQUIRED"
+    }
+  },
+  "medical_use": "NON_DIAGNOSTIC_HEALTH_MANAGEMENT_INPUT_ONLY",
+  "hardware_verified": false,
+  "product_ready": false
+}

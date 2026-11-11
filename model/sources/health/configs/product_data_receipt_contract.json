@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0.0",
+  "scope": "商业授权中国目标人群正式产品数据 / 接收与权利证据链",
+  "receipt_status": "PASS",
+  "allowed_acquisition_routes": [
+    "commercial_license",
+    "hospital_or_exam_center",
+    "product_self_collection"
+  ],
+  "required_receipt_checks": [
+    "secure_transfer_reviewed",
+    "malware_scan_passed",
+    "raw_files_read_only",
+    "deidentification_reviewed_before_analysis",
+    "no_unapproved_copy_or_transfer"
+  ],
+  "required_dataset_fields": [
+    "dataset_id",
+    "dataset_version",
+    "path",
+    "sha256",
+    "role",
+    "source_organization",
+    "acquisition_route",
+    "source_period_start",
+    "source_period_end",
+    "rights_evidence_ids",
+    "data_dictionary",
+    "label_definition",
+    "deidentification_record"
+  ],
+  "required_supporting_document_fields": [
+    "path",
+    "sha256"
+  ],
+  "required_evidence_document_fields": [
+    "evidence_id",
+    "path",
+    "sha256",
+    "covers_dataset_ids"
+  ],
+  "forbidden_path_markers": [
+    "charls",
+    "synthetic",
+    "demo",
+    "mock",
+    "fake",
+    "template"
+  ]
+}

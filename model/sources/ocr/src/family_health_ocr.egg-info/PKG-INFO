@@ -1,0 +1,55 @@
+Metadata-Version: 2.4
+Name: family-health-ocr
+Version: 0.1.0
+Summary: Local-first examination report OCR and human confirmation module
+License: Proprietary project; third-party components retain their licenses
+Requires-Python: <3.13,>=3.12
+Description-Content-Type: text/markdown
+Requires-Dist: fastapi==0.141.1
+Requires-Dist: httpx==0.28.1
+Requires-Dist: numpy==2.3.5
+Requires-Dist: onnx==1.22.0
+Requires-Dist: onnxruntime==1.28.0
+Requires-Dist: opencv-contrib-python==4.10.0.84
+Requires-Dist: paddleocr==3.7.0
+Requires-Dist: paddlepaddle==3.3.1
+Requires-Dist: pillow==12.3.0
+Requires-Dist: psutil==7.2.2
+Requires-Dist: pydantic==2.13.4
+Requires-Dist: pypdf==6.14.2
+Requires-Dist: pypdfium2==5.12.1
+Requires-Dist: python-multipart==0.0.32
+Requires-Dist: pyyaml==6.0.2
+Requires-Dist: reportlab==5.0.0
+Requires-Dist: uvicorn==0.52.1
+Provides-Extra: dev
+Requires-Dist: pip-licenses==5.5.5; extra == "dev"
+Requires-Dist: pytest==9.1.1; extra == "dev"
+Requires-Dist: pytest-cov==7.0.0; extra == "dev"
+Requires-Dist: ruff==0.16.1; extra == "dev"
+
+# 家庭健康管理体检报告 OCR 产品模块
+
+本仓库用于建立本地体检报告 OCR、结构化提取和人工确认模块。目标是减少人工录入工作量，并把用户确认后的结构化指标交给家庭健康管理系统。
+
+当前状态：工程初始化进行中；没有真实脱敏产品数据、商业使用权、独立验证、正式产品模型、RKNN 或 RK3568 实机结果。`product_complete=false`。
+
+## 不可越过的边界
+
+- OCR 结果在人工确认前不能写入正式健康数据。
+- 未确认数值不能触发高风险健康结论。
+- 本模块不提供疾病诊断，不能替代医生或医疗机构报告。
+- 合成报告只用于工程测试，不证明真实体检报告性能。
+- 不支持的格式、语言、模板或图片质量必须返回“不支持”或“需要人工处理”。
+- 真实报告只允许本地处理，不发送给外部 MCP、云 OCR 或远程大模型。
+
+## 当前入口
+
+入口将在实现后固定为项目内 `.venv-ocr` 下的 Python：
+
+```powershell
+.\.venv-ocr\Scripts\python.exe scripts\run_loop.py
+```
+
+状态见 `state/loop_state.json`，项目索引见 `docs/PROJECT_INDEX.md`，外部阻塞见 `docs/KNOWN_BLOCKERS.md`。
+

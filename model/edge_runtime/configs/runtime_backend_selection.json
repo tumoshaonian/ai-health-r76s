@@ -1,0 +1,10 @@
+{
+  "schema_version": "1.0.0",
+  "mode": "ENGINEERING",
+  "product_accepted": false,
+  "fallback_allowed": false,
+  "asr_backend_id": "asr_sherpa_cpu_xasr",
+  "ocr_backend_id": null,
+  "device_service_integration_verified": true,
+  "meaning": "The device service keeps X-ASR CPU as the explicit engineering ASR route after the research-only MED-CH comparison observed lower quality from Zipformer RKNN; this is not a product selection. OCR and all RKNN candidates remain unavailable and no silent fallback is allowed."
+}

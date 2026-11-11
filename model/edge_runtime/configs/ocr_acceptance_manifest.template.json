@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "template_status": "NOT_EVIDENCE_FILL_AND_RENAME",
+  "component": "ocr",
+  "rights_cleared": false,
+  "synthetic": false,
+  "independent_split": false,
+  "direct_identifiers_removed": false,
+  "approval_bindings": {
+    "privacy_legal_review": "REPLACE_WITH_APPROVED_EVIDENCE_SHA256",
+    "ocr_acceptance_data_rights_approval": "REPLACE_WITH_APPROVED_EVIDENCE_SHA256"
+  },
+  "cases": [
+    {
+      "sample_id": "ocr-accepted-001",
+      "path": "ocr/accepted-001.png",
+      "sha256": "REPLACE_WITH_FILE_SHA256",
+      "media_type": "image/png",
+      "should_reject": false,
+      "ground_truth": [
+        {"field": "systolic", "truth": "120", "required": true}
+      ]
+    },
+    {
+      "sample_id": "ocr-rejected-001",
+      "path": "ocr/rejected-001.png",
+      "sha256": "REPLACE_WITH_FILE_SHA256",
+      "media_type": "image/png",
+      "should_reject": true
+    }
+  ]
+}

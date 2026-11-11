@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0.0",
+  "status": "engineering_scope_not_product_approved",
+  "languages": ["zh-CN"],
+  "mime_types": ["image/jpeg", "image/png", "application/pdf"],
+  "extensions": [".jpg", ".jpeg", ".png", ".pdf"],
+  "max_upload_bytes": 20971520,
+  "max_image_pixels": 40000000,
+  "max_pdf_pages": 10,
+  "report_types": ["physical_examination_laboratory_table"],
+  "unsupported": [
+    "encrypted_pdf",
+    "active_content_pdf",
+    "non_chinese_primary_language",
+    "handwriting_primary_report",
+    "unknown_report_type",
+    "unreliable_table_association"
+  ],
+  "unsupported_action": "manual_processing_required"
+}
+

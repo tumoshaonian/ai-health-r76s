@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0.0",
+  "delivery_date": "2026-10-18",
+  "target": {
+    "soc": "RK3576",
+    "os": "Android 14",
+    "abi": "arm64-v8a"
+  },
+  "delivery_scope": "engineering_source_and_weights_handoff",
+  "hardware_verified": false,
+  "product_release": false,
+  "models": {
+    "health": "engineering_candidate_non_diagnostic",
+    "ocr_cpu": "engineering_candidate",
+    "ocr_rknn": "historical_research_candidate_requires_rk3576_validation",
+    "asr_onnx_android": "packaged_host_tested_requires_rk3576_validation",
+    "asr_rknn": "historical_research_candidate_requires_rk3576_validation"
+  },
+  "missing_for_final_acceptance": [
+    "RK3576 Android device evidence",
+    "Android OCR runtime integration",
+    "real authorized OCR and ASR acceptance inputs",
+    "commercial redistribution review",
+    "release signing and rollback acceptance"
+  ]
+}

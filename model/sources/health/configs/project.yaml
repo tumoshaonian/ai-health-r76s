@@ -1,0 +1,17 @@
+project_name: family-health-risk-model
+phase: engineering_baseline
+target_population: China
+engineering_dataset:
+  name: NHANES
+  cycles:
+    - 2015-2016
+    - 2017-2018
+  population: United States
+  final_product_evidence: false
+seed: 42
+split:
+  train: 0.70
+  validation: 0.20
+  test: 0.10
+medical_disclaimer: 本结果仅用于健康管理和风险筛查参考，不构成医疗诊断，不能替代医生。
+product_training_gate: blocked

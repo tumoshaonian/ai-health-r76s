@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "scope": "ARM64 ASR worker and device-service engineering integration only; not RK3566 or product acceptance",
+  "platform": "linux/arm64",
+  "base_image": "python:3.12.10-slim-bookworm",
+  "wheelhouse": "artifacts/arm64_wheelhouse/py312-locked-1137",
+  "requirements": {
+    "sherpa-onnx": "1.13.7",
+    "sherpa-onnx-core": "1.13.7",
+    "numpy": "2.5.1"
+  },
+  "s2_report": "reports/arm64_model_simulation_latest.json",
+  "asr": {
+    "status": "ENGINEERING_MODEL_AVAILABLE_PRODUCT_LICENSE_PENDING",
+    "model_dir": "语音转文字/家庭健康语音转文字_Codex_Goal_Loop/health_asr_codex_loop/models/sherpa/sherpa-onnx-x-asr-960ms-streaming-zipformer-transducer-zh-en-punct-int8-2026-06-05",
+    "model_manifest": "语音转文字/家庭健康语音转文字_Codex_Goal_Loop/health_asr_codex_loop/models/sherpa/model_manifest.json",
+    "sample_wav": "test_wavs/0.wav",
+    "operation_timeout_seconds": 120,
+    "product_accepted": false
+  },
+  "ocr": {
+    "status": "BLOCKED_EXTERNAL",
+    "engineering_worker_implemented": true,
+    "runtime_bootstrap_selected": false,
+    "product_worker_registered": false,
+    "test_double_allowed": false
+  },
+  "health": {
+    "runtime": "REAL_NON_DIAGNOSTIC_RULE_ENGINE",
+    "disease_probability_allowed": false
+  }
+}

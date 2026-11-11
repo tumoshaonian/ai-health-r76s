@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0.0",
+  "status": "PENDING_EXTERNAL_EVIDENCE",
+  "device_alias": null,
+  "acceptance_contract_sha256": null,
+  "device_preflight_sha256": null,
+  "approval_bindings": {
+    "privacy_legal_review": null,
+    "ocr_acceptance_data_rights_approval": null,
+    "asr_acceptance_data_rights_approval": null
+  },
+  "files": []
+}

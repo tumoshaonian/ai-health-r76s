@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0.0",
+  "scope": "engineering_adapter_pending_health_model_product_schema_and_medical_approval",
+  "ocr_schema_version": "1.0.0",
+  "health_model_input_schema_version": "1.0.0",
+  "downstream_contract_snapshot": {
+    "project": "健康模型/health-risk-model",
+    "input_schema_sha256": "ba6d5233814276ca349101274691e93b449402dd5d82df054d6d0375801e6523",
+    "feature_dictionary_sha256": "3465bf5c9c8c6b3ff4f827a7a9de4ad54495de14b9e83891681415510e63ddfd"
+  },
+  "policy": {
+    "unsupported_indicator_action": "reject_document",
+    "missing_value_action": "omit_never_zero_fill",
+    "unit_mismatch_action": "reject_without_approved_conversion",
+    "approved_unit_conversions": [],
+    "product_schema_approved": false,
+    "medical_unit_conversion_approved": false
+  },
+  "fields": {
+    "systolic_blood_pressure": {"target": "sbp", "target_unit": "mmHg", "target_range": [50, 300]},
+    "diastolic_blood_pressure": {"target": "dbp", "target_unit": "mmHg", "target_range": [20, 200]},
+    "fasting_glucose": {"target": "glucose", "target_unit": "mg/dL", "target_range": [20, 1000], "requires_context": "fasting"},
+    "hba1c": {"target": "hba1c", "target_unit": "%", "target_range": [2, 25]},
+    "total_cholesterol": {"target": "total_cholesterol", "target_unit": "mg/dL", "target_range": [30, 1000]},
+    "hdl_cholesterol": {"target": "hdl", "target_unit": "mg/dL", "target_range": [5, 250]},
+    "ldl_cholesterol": {"target": "ldl", "target_unit": "mg/dL", "target_range": [5, 800]},
+    "triglycerides": {"target": "triglycerides", "target_unit": "mg/dL", "target_range": [10, 5000]},
+    "creatinine": {"target": "creatinine", "target_unit": "mg/dL", "target_range": [0.1, 30]},
+    "urea_nitrogen": {"target": "bun", "target_unit": "mg/dL", "target_range": [1, 300]},
+    "uric_acid": {"target": "uric_acid", "target_unit": "mg/dL", "target_range": [0.5, 30]},
+    "white_blood_cell_count": {"target": "wbc", "target_unit": "10^9/L", "target_range": [0.1, 100]},
+    "hemoglobin": {"target": "hemoglobin", "target_unit": "g/dL", "target_range": [2, 25]},
+    "platelet_count": {"target": "platelet", "target_unit": "10^9/L", "target_range": [1, 2000]}
+  }
+}

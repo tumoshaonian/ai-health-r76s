@@ -1,0 +1,61 @@
+[build-system]
+requires = ["setuptools==82.0.1", "wheel==0.46.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "family-health-ocr"
+version = "0.1.0"
+description = "Local-first examination report OCR and human confirmation module"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = { text = "Proprietary project; third-party components retain their licenses" }
+dependencies = [
+  "cryptography==50.0.0",
+  "fastapi==0.141.1",
+  "httpx==0.28.1",
+  "numpy==2.3.5",
+  "onnx==1.22.0",
+  "onnxruntime==1.28.0",
+  "opencv-contrib-python==4.10.0.84",
+  "paddleocr==3.7.0",
+  "paddlepaddle==3.3.1",
+  "pillow==12.3.0",
+  "psutil==7.2.2",
+  "pydantic==2.13.4",
+  "pypdf==6.14.2",
+  "pypdfium2==5.12.1",
+  "python-multipart==0.0.32",
+  "pyyaml==6.0.2",
+  "reportlab==5.0.0",
+  "uvicorn==0.52.1"
+]
+
+[project.optional-dependencies]
+dev = [
+  "pip-licenses==5.5.5",
+  "pytest==9.1.1",
+  "pytest-cov==7.0.0",
+  "ruff==0.16.1"
+]
+
+[project.scripts]
+health-ocr = "health_ocr.cli:main"
+health-ocr-api = "health_ocr.api:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q --strict-markers --disable-warnings --basetemp=runtime/tmp/pytest"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "S"]
+ignore = ["S101"]

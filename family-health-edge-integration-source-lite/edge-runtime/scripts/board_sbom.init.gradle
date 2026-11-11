@@ -1,0 +1,65 @@
+// Engineering inventory of the unified application's resolved runtime; not a license approval.
+import groovy.json.JsonOutput
+import java.security.MessageDigest
+import org.gradle.api.artifacts.component.ModuleComponentIdentifier
+import org.gradle.api.artifacts.type.ArtifactTypeDefinition
+
+gradle.projectsEvaluated {
+    def host = gradle.rootProject.findProject(':app')
+    if (host == null) return // Flutter also evaluates its separate Gradle-plugin included build.
+    host.tasks.register('recordBoardSbom') {
+        doLast {
+            def flavor = host.findProperty('boardFlavor') ?: 'board'
+            def config = host.configurations.getByName(flavor + 'DebugRuntimeClasspath')
+            // Android project dependencies publish multiple artifacts for the same variant.
+            // Select classes explicitly rather than asking for an ambiguous untyped artifact.
+            def artifacts = config.incoming.artifactView {
+                attributes { attribute(ArtifactTypeDefinition.ARTIFACT_TYPE_ATTRIBUTE, 'android-classes-jar') }
+            }.artifacts.artifacts
+            def components = artifacts.sort { it.file.name }.collect { artifact ->
+                def file = artifact.file
+                def hash = MessageDigest.getInstance('SHA-256').digest(file.bytes).encodeHex().toString()
+                def id = artifact.id.componentIdentifier
+                def module = id instanceof ModuleComponentIdentifier ? id : null
+                def component = [type: 'library', 'bom-ref': 'sha256:' + hash,
+                                 name: module ? module.module : file.name,
+                                 hashes: [[alg: 'SHA-256', content: hash]],
+                                 properties: [[name: 'familyhealth:license-review', value: 'pending'],
+                                              [name: 'familyhealth:artifact-view', value: 'resolved-android-classes-jar']]]
+                if (module) {
+                    component.group = module.group
+                    component.version = module.version
+                    component.purl = "pkg:maven/${module.group}/${module.module}@${module.version}"
+                }
+                component.'bom-ref' = (module ? component.purl : id.displayName) + ':sha256:' + hash
+                component
+            }.unique { it.'bom-ref' }
+            // Include standalone native libraries which are not Java runtime classpath entries.
+            def vendor = host.rootDir.toPath().resolve('../../../../../vendor-yucheng-sdk2/插件/libs/arm64-v8a').normalize().toFile()
+            (flavor == 'board' ? vendor.listFiles().findAll { it.name.endsWith('.so') } : []).sort { it.name }.each { file ->
+                def hash = MessageDigest.getInstance('SHA-256').digest(file.bytes).encodeHex().toString()
+                components.add([type: 'library', 'bom-ref': 'sha256:' + hash, name: file.name,
+                                hashes: [[alg: 'SHA-256', content: hash]],
+                                properties: [[name: 'familyhealth:license-review', value: 'pending']]])
+            }
+            def apk = host.layout.buildDirectory.file('outputs/apk/' + flavor + '/debug/app-' + flavor + '-debug.apk').get().asFile
+            new java.util.zip.ZipFile(apk).withCloseable { archive ->
+                archive.entries().findAll { it.name.startsWith('lib/') && it.name.endsWith('.so') }.each { entry ->
+                    def hash = MessageDigest.getInstance('SHA-256').digest(archive.getInputStream(entry).bytes).encodeHex().toString()
+                    components.add([type: 'library', 'bom-ref': 'apk-native:' + entry.name, name: entry.name,
+                                    hashes: [[alg: 'SHA-256', content: hash]],
+                                    properties: [[name: 'familyhealth:scope', value: 'packaged-native-library'], [name: 'familyhealth:license-review', value: 'pending']]])
+                }
+            }
+            def bom = [bomFormat: 'CycloneDX', specVersion: '1.5', version: 1,
+                       metadata: [component: [type: 'application', name: 'family-health-' + flavor, version: '2.0.0-family-candidate'],
+                                  properties: [[name: 'familyhealth:scope', value: 'resolved-' + flavor + '-debug-runtime-and-packaged-native-libraries'],
+                                               [name: 'familyhealth:commercial-release-approved', value: 'false'],
+                                               [name: 'familyhealth:excluded', value: 'Android platform, build tooling, and test-only dependencies; embedded vendor dependencies need separate review']]],
+                       components: components]
+            def output = host.rootDir.toPath().resolve('../../configs/' + (flavor == 'board' ? 'board_sbom' : 'board_lab_sbom') + '.cdx.json').normalize().toFile()
+            output.text = JsonOutput.prettyPrint(JsonOutput.toJson(bom)) + '\n'
+            println "Recorded ${components.size()} runtime components in ${output}"
+        }
+    }
+}

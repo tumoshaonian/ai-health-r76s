@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0.0",
+  "sensitivity": "high",
+  "processing": "local_only",
+  "ordinary_logs_may_contain": [
+    "task_id",
+    "event_code",
+    "duration_bucket",
+    "file_size_bucket",
+    "error_code",
+    "component_version_hash"
+  ],
+  "ordinary_logs_must_not_contain": [
+    "report_bytes",
+    "complete_ocr_text",
+    "health_indicator_values",
+    "names",
+    "identity_numbers",
+    "phone_numbers",
+    "addresses",
+    "medical_record_numbers",
+    "barcodes",
+    "qr_codes",
+    "signatures",
+    "birth_dates"
+  ],
+  "temporary_file_ttl_seconds": 3600,
+  "external_tool_data_transfer_allowed": false,
+  "privacy_failure_blocks_acceptance": true
+}
+

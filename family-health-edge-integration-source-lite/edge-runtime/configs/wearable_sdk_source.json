@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0.0",
+  "status": "SOURCE_FROZEN_ENGINEERING_PRODUCT_BLOCKED",
+  "source": {
+    "repository": "https://gitee.com/yucheng_3/yc_product_plugin",
+    "branch": "master",
+    "upstream_commit_short_observed": "10200da",
+    "upstream_commit_full": null,
+    "archive_path": "vendor/yucheng/yc_product_plugin-master.zip",
+    "archive_sha256": "f794c9f7dae1825737450a8ec48904a5c44d619dde9123898668dc9e7c1efe06",
+    "archive_bytes": 26955198,
+    "retrieved_on": "2026-10-10",
+    "immutable_upstream_reference": false,
+    "extraction_complete": false,
+    "extraction_note": "Android and Dart sources extracted; Windows rejected several iOS framework link-like entries."
+  },
+  "plugin": {
+    "package": "yc_product_plugin",
+    "pubspec_version": "0.0.1",
+    "source_constant_version": "0.0.2",
+    "min_sdk": 26,
+    "compile_sdk": 35,
+    "declared_abis": ["armeabi", "armeabi-v7a", "arm64-v8a"],
+    "product_abi": "arm64-v8a"
+  },
+  "license": {
+    "repository_root": "MIT",
+    "plugin_directory_license": "PLACEHOLDER",
+    "embedded_aar_jar_notices_found": false,
+    "commercial_redistribution_approved": false,
+    "legal_review_required": true
+  },
+  "security_findings": {
+    "example_release_uses_debug_signing": true,
+    "example_requests_excessive_permissions": true,
+    "product_must_copy_example_manifest": false,
+    "health_values_may_appear_in_vendor_debug_output": true
+  },
+  "capabilities_observed": ["ble_scan", "connect", "disconnect", "steps", "sleep", "heart_rate", "blood_pressure", "blood_oxygen", "temperature", "blood_glucose", "hrv", "ecg", "sports"],
+  "product_use_allowed": false
+}

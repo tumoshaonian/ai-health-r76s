@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0.0",
+  "scope": "official_pretrained_engineering_baseline_only",
+  "product_model": false,
+  "download_completed_at": "2026-08-05T05:29:46.858888+00:00",
+  "download_source": "PaddleX official BOS host selected explicitly",
+  "paddleocr_version": "3.7.0",
+  "paddlepaddle_version": "3.3.1",
+  "upstream_repository": "https://github.com/PaddlePaddle/PaddleOCR",
+  "upstream_repository_license": "Apache-2.0",
+  "model_weight_license_review": "PENDING_LEGAL_CONFIRMATION",
+  "cpu_inference_configuration": {
+    "device": "cpu",
+    "enable_mkldnn": false,
+    "reason": "PaddlePaddle 3.3.x known oneDNN PIR regression on CPU"
+  },
+  "models": [
+    {
+      "name": "PP-OCRv5_mobile_det",
+      "purpose": "text_detection",
+      "source_url": "https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/PP-OCRv5_mobile_det_infer.tar",
+      "resolved_local_dir": "models/official_pretrained/paddlex_cache/official_models/PP-OCRv5_mobile_det",
+      "size_bytes": 4923617,
+      "files": [
+        {
+          "path": "inference.json",
+          "size_bytes": 229777,
+          "sha256": "05feef1acb00aa4cd7362b15f7f501fc4f99d7b1fa73c1c871e0c7b1504b0f5c"
+        },
+        {
+          "path": "inference.pdiparams",
+          "size_bytes": 4692937,
+          "sha256": "afa1820cb16c1fd0dad589d0f8b389139061c1ef6d68019685fd07be997dda5b"
+        },
+        {
+          "path": "inference.yml",
+          "size_bytes": 903,
+          "sha256": "98069072e1b6b37d727fd9d9f11725faa46d6ea0de012f2ed26caea011c37699"
+        }
+      ]
+    },
+    {
+      "name": "PP-OCRv5_mobile_rec",
+      "purpose": "text_recognition",
+      "source_url": "https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/PP-OCRv5_mobile_rec_infer.tar",
+      "resolved_local_dir": "models/official_pretrained/paddlex_cache/official_models/PP-OCRv5_mobile_rec",
+      "size_bytes": 16824734,
+      "files": [
+        {
+          "path": "inference.json",
+          "size_bytes": 217724,
+          "sha256": "24587345250c7332d0fc6f9a44e794d078cdaeb64c302fef906f325619de2569"
+        },
+        {
+          "path": "inference.pdiparams",
+          "size_bytes": 16458665,
+          "sha256": "2460da90875937c94db97eba74ae3d9e5d4c4c57c42f1f41531c09a26bcc771a"
+        },
+        {
+          "path": "inference.yml",
+          "size_bytes": 148345,
+          "sha256": "5dfeb2777f6d0db8177d8128a8acfcf6e6276dc4ac73ea3bf0dc06d6a5e85d8e"
+        }
+      ]
+    }
+  ]
+}

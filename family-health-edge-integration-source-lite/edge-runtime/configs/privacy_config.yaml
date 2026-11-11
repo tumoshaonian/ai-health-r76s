@@ -1,0 +1,14 @@
+schema_version: "1.0.0"
+approval_status: "PENDING_NAMED_PRIVACY_REVIEW"
+local_only: true
+raw_audio_persisted: false
+raw_report_uploaded: false
+health_values_in_application_logs: false
+member_isolation_required: true
+confirmation_before_storage: true
+encryption_at_rest_required: true
+device_key_hardcoding_forbidden: true
+export_correction_deletion_required: true
+cloud_sync_enabled: false
+operational_log_retention_days: 30
+operational_log_content_policy: "ALLOW_LISTED_CODES_ONLY"

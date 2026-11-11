@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0.0",
+  "contract_version": "draft-1",
+  "frozen_before_testing": false,
+  "approval_status": "PENDING_NAMED_APPROVAL",
+  "thresholds": {
+    "ocr_field_exact_match_min": null,
+    "ocr_required_field_recall_min": null,
+    "ocr_unsupported_input_rejection_min": null,
+    "asr_cer_max": null,
+    "asr_health_slot_exact_match_min": null,
+    "p95_latency_ms_max": null,
+    "peak_memory_mib_max": null,
+    "max_temperature_c": null,
+    "soak_duration_hours_min": null,
+    "unrecovered_crashes_max": null
+    ,"memory_growth_mib_max": null
+  },
+  "required_scenarios": [
+    "offline_operation",
+    "power_loss_recovery",
+    "disk_full",
+    "database_corruption",
+    "model_hash_mismatch",
+    "microphone_disconnect",
+    "child_service_crash",
+    "proxy_environment",
+    "privacy_log_scan",
+    "clean_device_install",
+    "signed_offline_upgrade",
+    "automatic_rollback",
+    "old_version_recovery",
+    "offline_three_runtime_application",
+    "factory_identity_provisioning",
+    "per_device_key_provisioning",
+    "signed_ota_update",
+    "cross_sku_update_rejection",
+    "target_vulnerability_scan",
+    "rk3566_hardening"
+  ],
+  "hardware_evidence_required": true,
+  "real_ocr_inputs_required": true,
+  "real_human_asr_inputs_required": true,
+  "real_ocr_inputs_available": false,
+  "real_human_asr_inputs_available": false,
+  "results_source": "reports/computed_acceptance_metrics.json"
+}

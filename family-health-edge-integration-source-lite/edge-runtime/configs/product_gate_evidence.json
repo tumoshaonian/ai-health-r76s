@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0.0",
+  "instructions": "Set approved=true only after attaching the named evidence file and its SHA-256. Automation verifies both.",
+  "gates": {
+    "product_scope_approval": {"approved": false, "evidence_file": null, "evidence_sha256": null, "approved_by": null, "approved_at": null},
+    "classification_legal_opinion": {"approved": false, "evidence_file": null, "evidence_sha256": null, "approved_by": null, "approved_at": null},
+    "privacy_legal_review": {"approved": false, "evidence_file": null, "evidence_sha256": null, "approved_by": null, "approved_at": null},
+    "ocr_commercial_distribution_opinion": {"approved": false, "evidence_file": null, "evidence_sha256": null, "approved_by": null, "approved_at": null},
+    "asr_commercial_distribution_opinion": {"approved": false, "evidence_file": null, "evidence_sha256": null, "approved_by": null, "approved_at": null},
+    "management_runtime_distribution_opinion": {"approved": false, "evidence_file": null, "evidence_sha256": null, "approved_by": null, "approved_at": null},
+    "ocr_acceptance_data_rights_approval": {"approved": false, "evidence_file": null, "evidence_sha256": null, "approved_by": null, "approved_at": null},
+    "asr_acceptance_data_rights_approval": {"approved": false, "evidence_file": null, "evidence_sha256": null, "approved_by": null, "approved_at": null},
+    "health_rules_approval": {"approved": false, "evidence_file": null, "evidence_sha256": null, "approved_by": null, "approved_at": null},
+    "acceptance_threshold_approval": {"approved": false, "evidence_file": null, "evidence_sha256": null, "approved_by": null, "approved_at": null},
+    "encryption_key_design_approval": {"approved": false, "evidence_file": null, "evidence_sha256": null, "approved_by": null, "approved_at": null},
+    "security_threat_model_approval": {"approved": false, "evidence_file": null, "evidence_sha256": null, "approved_by": null, "approved_at": null},
+    "rk3566_independent_acceptance": {"approved": false, "evidence_file": null, "evidence_sha256": null, "approved_by": null, "approved_at": null},
+    "release_signing_key_provisioning": {"approved": false, "evidence_file": null, "evidence_sha256": null, "approved_by": null, "approved_at": null},
+    "release_approval": {"approved": false, "evidence_file": null, "evidence_sha256": null, "approved_by": null, "approved_at": null}
+  }
+}

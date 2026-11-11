@@ -1,0 +1,2 @@
+[console_scripts]
+health-ocr-api = health_ocr.api:main

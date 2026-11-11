@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "template_status": "NOT_EVIDENCE_FILL_AND_RENAME",
+  "device_alias": "rk3576-acceptance-01",
+  "acceptance_contract_sha256": "REPLACE_AFTER_NAMED_APPROVAL_AND_FREEZE",
+  "device_preflight_sha256": "REPLACE_AFTER_REMOTE_PREFLIGHT_IMPORT",
+  "approval_bindings": {
+    "privacy_legal_review": "REPLACE_WITH_APPROVED_EVIDENCE_SHA256",
+    "ocr_acceptance_data_rights_approval": "REPLACE_WITH_APPROVED_EVIDENCE_SHA256",
+    "asr_acceptance_data_rights_approval": "REPLACE_WITH_APPROVED_EVIDENCE_SHA256"
+  },
+  "files": [
+    {"kind": "ocr_jsonl", "path": "evidence/acceptance/ocr.jsonl", "sha256": "REPLACE", "rights_cleared": false, "synthetic": false, "independent_split": false, "direct_identifiers_removed": false},
+    {"kind": "asr_jsonl", "path": "evidence/acceptance/asr.jsonl", "sha256": "REPLACE", "rights_cleared": false, "synthetic": false, "independent_split": false, "direct_identifiers_removed": false},
+    {"kind": "performance_jsonl", "path": "evidence/acceptance/performance.jsonl", "sha256": "REPLACE", "rights_cleared": false, "synthetic": false, "independent_split": false, "direct_identifiers_removed": false},
+    {"kind": "soak_json", "path": "evidence/acceptance/soak.json", "sha256": "REPLACE", "rights_cleared": false, "synthetic": false, "independent_split": false, "direct_identifiers_removed": false},
+    {"kind": "scenarios_json", "path": "evidence/acceptance/scenarios.json", "sha256": "REPLACE", "rights_cleared": false, "synthetic": false, "independent_split": false, "direct_identifiers_removed": false}
+  ]
+}

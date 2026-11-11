@@ -1,0 +1,151 @@
+{
+  "schema_version": "1.0.0",
+  "audit_date": "2026-09-23",
+  "decision": "PROCUREMENT_OR_AUTHORIZED_COLLECTION_REQUIRED_FOR_PRODUCT_ACCEPTANCE",
+  "contract_signed_count": 0,
+  "data_received_count": 0,
+  "product_acceptance_dataset_selected": false,
+  "candidates": [
+    {
+      "id": "datatang_target_mic_mandarin_medical_asr",
+      "component": "ASR",
+      "route": "paid_custom_collection",
+      "source_url": "https://datatang.com/customer-service",
+      "supplier": "DataTang",
+      "public_evidence": "The supplier states that it offers copyrighted multilingual speech datasets, per-dataset authorization documents and scenario-specific collection.",
+      "required_contract_scope": [
+        "commercial model training, validation and embedded distribution",
+        "speaker consent covering commercial ASR model development",
+        "target RK3566 microphone and enclosure recording",
+        "Mandarin medical and family-health command vocabulary",
+        "speaker-disjoint sealed acceptance set",
+        "perpetual retention of metrics and audit hashes"
+      ],
+      "status": "PROCUREMENT_LEAD_NO_CONTRACT"
+    },
+    {
+      "id": "magicdata_mandarin_asr_commercial_license",
+      "component": "ASR",
+      "route": "paid_existing_or_custom_dataset",
+      "source_url": "https://www.magicdatatech.com/datasets/asr/",
+      "supplier": "Magic Data Technology",
+      "public_evidence": "The supplier publishes Mandarin ASR datasets and identifies itself as copyright owner; an explicit product contract and medical-domain scope are still required.",
+      "required_contract_scope": [
+        "commercial model training and on-device distribution",
+        "source speaker consent and privacy provenance",
+        "medical-domain vocabulary and spontaneous commands",
+        "target microphone recordings",
+        "independent sealed acceptance partition"
+      ],
+      "status": "PROCUREMENT_LEAD_NO_CONTRACT"
+    },
+    {
+      "id": "magicdata_mandarin_conversational_catalog",
+      "component": "ASR",
+      "route": "paid_existing_dataset_plus_target_domain_extension",
+      "source_url": "https://www.magicdatatech.com/index.php/dataset/mdt-asr-b012-mandarin-chinese-conversational-speech-recognition-corpus/",
+      "supplier": "Magic Data Technology",
+      "public_evidence": "The supplier lists a 1,000-hour Mandarin conversational corpus recorded on mobile phones and a separate 127-hour spontaneous Mandarin corpus, but neither listing establishes medical-domain or RK3566 target-microphone coverage.",
+      "required_contract_scope": [
+        "commercial model training, quantization and embedded distribution",
+        "right to retain and distribute derived weights",
+        "speaker consent and privacy provenance",
+        "medical and family-health vocabulary extension",
+        "target microphone and enclosure recordings",
+        "speaker-disjoint sealed acceptance set"
+      ],
+      "status": "PROCUREMENT_LEAD_NO_CONTRACT"
+    },
+    {
+      "id": "mobiwusi_mandarin_medical_speech",
+      "component": "ASR",
+      "route": "vendor_subscription_or_contract_due_diligence",
+      "source_url": "https://www.mobiwusi.com/detail/d2a7d73a3c087cf3447fd422524e57ab",
+      "supplier": "Mobiwusi",
+      "public_evidence": "The listing describes 2,000 Mandarin medical-speech samples and says the public copy is CC-BY-NC-SA while commercial use requires a subscription or contract; its descriptions of real versus simulated scenes are inconsistent.",
+      "required_contract_scope": [
+        "written commercial product-training and embedded-deployment grant",
+        "documented speaker consent and source provenance",
+        "clarification of real versus simulated collection",
+        "target microphone recollection or matched supplement",
+        "speaker-disjoint independent acceptance set"
+      ],
+      "status": "LOW_CONFIDENCE_PROCUREMENT_LEAD_ENHANCED_DUE_DILIGENCE"
+    },
+    {
+      "id": "datatang_health_report_ocr_custom_collection",
+      "component": "OCR",
+      "route": "paid_custom_collection_and_annotation",
+      "source_url": "https://www.datatang.com/health",
+      "supplier": "DataTang",
+      "public_evidence": "The supplier advertises medical OCR annotation, OCR data customization and a completed 250,000-image medical-invoice labeling project.",
+      "required_contract_scope": [
+        "commercial OCR training, validation and embedded distribution",
+        "real Chinese health-check reports rather than invoices only",
+        "patient and institution authorization with irreversible de-identification",
+        "hospital, template, scanner and phone-capture diversity",
+        "field-level ground truth with double review and adjudication",
+        "institution-disjoint sealed acceptance set"
+      ],
+      "status": "PROCUREMENT_LEAD_NO_CONTRACT"
+    },
+    {
+      "id": "kingmed_trusted_medical_data_space",
+      "component": "HEALTH_OCR",
+      "route": "authorized_data_space_partnership",
+      "source_url": "https://www.nda.gov.cn/sjj/ywpd/sjzy/1121/20251121112240886245782_pc.html",
+      "supplier": "KingMed Diagnostics trusted medical data space",
+      "public_evidence": "The National Data Administration reports more than 30 authorized datasets and medical-test-report data being opened to authorized partners through the trusted data space.",
+      "required_contract_scope": [
+        "named product-training and independent-validation purpose",
+        "patient and institution authorization chain",
+        "privacy-preserving processing environment and export controls",
+        "Chinese target-population coverage and outcome definitions",
+        "report-image OCR labels where OCR use is included",
+        "right to retain derived model artifacts and audit evidence"
+      ],
+      "status": "PARTNERSHIP_LEAD_NO_CONTRACT"
+    },
+    {
+      "id": "guangzhou_health_trusted_data_space",
+      "component": "HEALTH_OCR",
+      "route": "scenario_authorized_data_space",
+      "source_url": "https://www.nda.gov.cn/sjj/ywpd/sjzy/0511/20260511210307345694514_pc.html",
+      "supplier": "Guangzhou health trusted data space participants",
+      "public_evidence": "The National Data Administration describes one-scenario-one-authorization and digital-contract access to examination and laboratory reports, with 39 specialty datasets.",
+      "required_contract_scope": [
+        "explicit commercial family-health warning product use",
+        "data-holder and participant authorization",
+        "secure-compute or data-sandbox execution terms",
+        "exportable aggregate metrics and deployable derived model rights",
+        "independent site and time holdouts"
+      ],
+      "status": "PARTNERSHIP_LEAD_NO_CONTRACT"
+    },
+    {
+      "id": "iqvia_china_regional_ehr",
+      "component": "HEALTH",
+      "route": "commercial_ehr_license_and_validation_partnership",
+      "source_url": "https://www.iqvia.com/library/fact-sheets/china-regional-electronic-health-records-rehr-dataset",
+      "supplier": "IQVIA",
+      "public_evidence": "The supplier describes a China regional EHR dataset spanning three regional sources, 333 hospitals and 256 health-center stations, with demographics, diagnoses, procedures, laboratory tests and utilization data for commercial and AI/ML analysis.",
+      "required_contract_scope": [
+        "commercial family-health warning model training and deployment",
+        "right to export, retain and distribute derived edge-model weights",
+        "person-disjoint, site-disjoint and time-disjoint partitions",
+        "explicit outcome definitions and label-observation windows",
+        "target-population and routine-health-check coverage analysis",
+        "independent external validation source",
+        "privacy, localization and secure-compute obligations"
+      ],
+      "status": "PROCUREMENT_LEAD_NO_CONTRACT"
+    }
+  ],
+  "non_negotiable_acceptance": [
+    "No dataset enters training or acceptance before a signed contract and immutable intake manifest exist.",
+    "The contract must name commercial embedded-product model development; generic research permission is insufficient.",
+    "Training, validation and sealed test identities must be disjoint at speaker/person/institution level as applicable.",
+    "Raw personal health information must not be copied into the ordinary repository or release bundle.",
+    "CHARLS remains permanently excluded."
+  ]
+}

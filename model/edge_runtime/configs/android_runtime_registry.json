@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0.0",
+  "target": {
+    "os_family": "Android",
+    "android_release": "14",
+    "soc": "RK3576",
+    "abi": "arm64-v8a"
+  },
+  "release_policy": "FAIL_CLOSED",
+  "runtimes": {
+    "health": {
+      "status": "ENGINEERING_READY_PRODUCT_BLOCKED",
+      "implementation": "android_app/lib/health_rules.dart",
+      "execution_mode": "EMBEDDED_DART_RULES",
+      "packaged_in_debug_apk": true,
+      "product_enabled": false,
+      "blockers": [
+        "named_health_rule_approval_missing",
+        "rk3576_android_acceptance_missing"
+      ]
+    },
+    "ocr": {
+      "status": "BLOCKED_NO_ANDROID_RUNTIME",
+      "implementation": null,
+      "execution_mode": null,
+      "packaged_in_debug_apk": false,
+      "product_enabled": false,
+      "blockers": [
+        "android_aar_jni_or_ndk_runtime_not_selected",
+        "commercial_distribution_approval_missing",
+        "authorized_acceptance_data_missing",
+        "rk3576_android_acceptance_missing"
+      ]
+    },
+    "asr": {
+      "status": "ENGINEERING_PACKAGED_NOT_EXECUTED_ANDROID",
+      "implementation": "android_app/lib/asr_runtime.dart",
+      "microphone_capture_implementation": "android_app/lib/asr_microphone.dart",
+      "execution_mode": "SHERPA_ONNX_ANDROID_CPU_STREAMING",
+      "packaged_in_debug_apk": true,
+      "microphone_capture_packaged": true,
+      "product_enabled": false,
+      "blockers": [
+        "commercial_distribution_approval_missing",
+        "target_microphone_acceptance_data_missing",
+        "android_runtime_execution_missing",
+        "rk3576_android_acceptance_missing"
+      ]
+    }
+  },
+  "all_three_android_runtimes_ready": false,
+  "formal_release_allowed": false
+}

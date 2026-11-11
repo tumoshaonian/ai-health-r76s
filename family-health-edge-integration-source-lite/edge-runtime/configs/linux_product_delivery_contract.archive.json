@@ -1,0 +1,10 @@
+{
+  "schema_version": "1.0.0",
+  "archived_at": "2026-10-10T00:00:00+08:00",
+  "archive_reason": "Superseded by Android product delivery contract.",
+  "deployment_mode": "PHYSICAL_EDGE_PRODUCT",
+  "target_architecture": "aarch64",
+  "management_runtime_packaging": "PyInstaller onefile ARM64",
+  "required_release_directory": "systemd",
+  "formal_release_allowed": false
+}

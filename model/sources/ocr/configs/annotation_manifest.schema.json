@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "scope": "formal_human_verified_examination_report_truth",
+  "required_manifest_fields": [
+    "schema_version",
+    "dataset_id",
+    "annotation_version",
+    "review_policy",
+    "records"
+  ],
+  "required_record_fields": [
+    "report_path",
+    "report_sha256",
+    "annotation_path",
+    "annotation_sha256",
+    "split",
+    "entity_pseudonym_hash",
+    "source_group_hash",
+    "annotator_id",
+    "annotated_at",
+    "reviewer_id",
+    "reviewed_at",
+    "conflict_state",
+    "independent_truth_sealed",
+    "used_for_tuning"
+  ],
+  "review_policy_modes": ["dual_review_all", "approved_sampling"],
+  "conflict_states": ["no_conflict", "resolved"],
+  "truth_sources": ["human_transcription", "human_verified_initial_draft"],
+  "high_low_flags": ["low", "normal", "high", "not_provided", "uncertain"],
+  "split_values": ["development", "development_test", "independent_validation"],
+  "independent_validation_truth_visibility": "sealed",
+  "notes": [
+    "This schema does not authorize any dataset and cannot replace a valid dataset receipt.",
+    "OCR output is never accepted as unreviewed truth.",
+    "Every report, annotation file, person entity and augmentation source group is hash bound.",
+    "Validation output must not include transcription text or health values."
+  ]
+}

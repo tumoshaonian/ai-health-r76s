@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0.0",
+  "official_pretrained": [
+    {
+      "name": "PP-OCRv5_mobile_det",
+      "role": "engineering_text_detection_baseline",
+      "manifest": "models/official_pretrained/manifest.json",
+      "product_approved": false,
+      "license_review": "PENDING_LEGAL_CONFIRMATION"
+    },
+    {
+      "name": "PP-OCRv5_mobile_rec",
+      "role": "engineering_chinese_text_recognition_baseline",
+      "manifest": "models/official_pretrained/manifest.json",
+      "product_approved": false,
+      "license_review": "PENDING_LEGAL_CONFIRMATION"
+    }
+  ],
+  "engineering_candidates": [],
+  "product_candidates": [],
+  "formal_training_started": false,
+  "formal_training_complete": false,
+  "product_model_frozen": false,
+  "product_complete": false
+}

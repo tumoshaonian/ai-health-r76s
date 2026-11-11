@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-09-22T12:25:03.663452+00:00",
+  "status": "OFFICIAL_MODELS_ARCHIVED_RESEARCH_ONLY_PRODUCT_BLOCKED",
+  "source_product_tree": "端侧上线",
+  "model_root": "artifacts/official_models",
+  "file_count": 12,
+  "total_bytes": 650339242,
+  "product_selected": false,
+  "formal_release_allowed": false,
+  "hardware_measured": false,
+  "records": [
+    {
+      "path": "artifacts/official_models/rknn_engineering/ppocrv4_det_fp16.rknn",
+      "bytes": 3423099,
+      "sha256": "12d845dcc327cb197532a2c841a6f1226303fd6d4f836cbf3d7f88ec02dbb82a"
+    },
+    {
+      "path": "artifacts/official_models/rknn_engineering/ppocrv4_rec_fp16.rknn",
+      "bytes": 6458809,
+      "sha256": "4449fef67b3378d7eeb7c16036071c3a1fd53d2bfb7608a4863f3a6782499378"
+    },
+    {
+      "path": "artifacts/official_models/rknn_engineering/zipformer_decoder_fp16.rknn",
+      "bytes": 7308521,
+      "sha256": "d01879b4af632583fec7db7b7cd86cac8c3dfa8c027516ae2921e94523eed815"
+    },
+    {
+      "path": "artifacts/official_models/rknn_engineering/zipformer_encoder_fp16.rknn",
+      "bytes": 110997426,
+      "sha256": "1f2482aa826080dfef3865972efce5fa700f14fd7ec3b6c999b78e46fc2c6248"
+    },
+    {
+      "path": "artifacts/official_models/rknn_engineering/zipformer_joiner_fp16.rknn",
+      "bytes": 6480086,
+      "sha256": "ff4e3d70603e20417265072eb5a16133b24763bf603c9e5c75200fd9184bce3f"
+    },
+    {
+      "path": "artifacts/official_models/source_onnx/ppocrv4_det.onnx",
+      "bytes": 4771801,
+      "sha256": "55a2092c7068bc8e9c79e4564958beaacdd66e802fd2eeffbba7604003dbb5c2"
+    },
+    {
+      "path": "artifacts/official_models/source_onnx/ppocrv4_rec.onnx",
+      "bytes": 10862445,
+      "sha256": "773fc4e13c25f4847fb82aa2112dc673355c13c0b32b066ae2fb082478810916"
+    },
+    {
+      "path": "artifacts/official_models/source_onnx/whisper_decoder_base_20s.onnx",
+      "bytes": 313437374,
+      "sha256": "c7dae5e7685050babf92babeca09cf25e40fb3b394265c34b501afe2270cfd18"
+    },
+    {
+      "path": "artifacts/official_models/source_onnx/whisper_encoder_base_20s.onnx",
+      "bytes": 81395931,
+      "sha256": "bb3b84cae0bbecf22d07f3dc1406390edcb4e2efcaa90db996816538294c3e09"
+    },
+    {
+      "path": "artifacts/official_models/source_onnx/zipformer_decoder_epoch_99_avg_1.onnx",
+      "bytes": 13877499,
+      "sha256": "4ad42af0618b5b4813bb04928db40d1165ab1e95543be2b5bc0d75f521e64088"
+    },
+    {
+      "path": "artifacts/official_models/source_onnx/zipformer_encoder_epoch_99_avg_1.onnx",
+      "bytes": 78492508,
+      "sha256": "7b39a66367161202a1f19142e656cdece37843dc1e108fc0b08c4f50b63acb09"
+    },
+    {
+      "path": "artifacts/official_models/source_onnx/zipformer_joiner_epoch_99_avg_1.onnx",
+      "bytes": 12833743,
+      "sha256": "0919a46eecec8c03290ea3193ebcab127f93bab85784c7cbeb020fda000218ce"
+    }
+  ]
+}

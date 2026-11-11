@@ -1,0 +1,32 @@
+android_app_import {
+    name: "FamilyHealthTerminal",
+    apk: "FamilyHealthTerminal.apk",
+    certificate: "platform",
+    privileged: true,
+    product_specific: true,
+    // Flutter includes optional WindowManager extensions that may be absent on the BSP.
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    required: [
+        "familyhealth_terminal_privapp_permissions",
+        "familyhealth_terminal_default_permissions",
+    ],
+}
+
+prebuilt_etc {
+    name: "familyhealth_terminal_privapp_permissions",
+    src: "privapp-permissions-familyhealth-terminal.xml",
+    filename_from_src: true,
+    sub_dir: "permissions",
+    product_specific: true,
+}
+
+prebuilt_etc {
+    name: "familyhealth_terminal_default_permissions",
+    src: "default-permissions-familyhealth-terminal.xml",
+    filename_from_src: true,
+    sub_dir: "default-permissions",
+    product_specific: true,
+}

@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ENGINEERING_BUILD_LOCK_PRODUCT_LEGAL_APPROVAL_REQUIRED",
+  "target_platform": "linux/arm64",
+  "target_elf_machine": 183,
+  "python_version": "3.12.10",
+  "base_image": "python@sha256:91487c05f87617b9d1165274c07a9b0040dfef21a855b5b418a0ebc6aa26c5de",
+  "build_image_profile": {
+    "upstream_tag_observed": "python:3.12.10-bookworm",
+    "distribution": "Debian 12 bookworm",
+    "architecture": "aarch64",
+    "objdump": "GNU Binutils for Debian 2.40",
+    "runtime_distribution_component": false
+  },
+  "builder": {
+    "name": "PyInstaller",
+    "version": "6.22.3",
+    "mode": "onefile",
+    "upstream": "https://github.com/pyinstaller/pyinstaller",
+    "license": "GPL-2.0-or-later WITH Bootloader-exception",
+    "commercial_distribution_candidate": true,
+    "named_legal_approval": false
+  },
+  "artifact_name": "family-health-edge-tool",
+  "commands": [
+    "activation-marker",
+    "check-release-health",
+    "check-rollback-transition",
+    "verify-current-release",
+    "verify-release-bundle"
+  ],
+  "wheelhouse": "artifacts/arm64_runtime_tool_builder/wheelhouse",
+  "wheels": [
+    {
+      "file": "altgraph-0.17.5-py2.py3-none-any.whl",
+      "size": 21228,
+      "sha256": "f3a22400bce1b0c701683820ac4f3b159cd301acab067c51c653e06961600597",
+      "license": "MIT"
+    },
+    {
+      "file": "packaging-26.3-py3-none-any.whl",
+      "size": 129956,
+      "sha256": "d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c",
+      "license": "Apache-2.0 OR BSD-2-Clause"
+    },
+    {
+      "file": "pefile-2024.8.26-py3-none-any.whl",
+      "size": 74766,
+      "sha256": "76f8b485dcd3b1bb8166f1128d395fa3d87af26360c2358fb75b80019b957c6f",
+      "license": "MIT"
+    },
+    {
+      "file": "pyinstaller_hooks_contrib-2026.7-py3-none-any.whl",
+      "size": 459445,
+      "sha256": "24257a04c7a5a7a034cf28e39dcee20fbeeb9f043076729480f2e1b69904408a",
+      "license": "GPL-2.0-or-later for build hooks; Apache-2.0 for bundled runtime hooks"
+    },
+    {
+      "file": "pyinstaller-6.22.3-py3-none-manylinux2014_aarch64.whl",
+      "size": 758172,
+      "sha256": "312da84b4b31ab9750066a823734c11b7c68757fdd67c9f038bf19c330a954e4",
+      "license": "GPL-2.0-or-later WITH Bootloader-exception"
+    },
+    {
+      "file": "pywin32_ctypes-0.2.3-py3-none-any.whl",
+      "size": 30756,
+      "sha256": "8a1513379d709975552d202d942d9837758905c8d01eb82b8bcc30918929e7b8",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "file": "setuptools-84.0.0-py3-none-any.whl",
+      "size": 818216,
+      "sha256": "51a52592b3b99e102b609654876bd65f19f999935166d1352678931132b0c670",
+      "license": "MIT with vendored dependency notices"
+    }
+  ],
+  "build_network_allowed": false,
+  "global_python_required_at_runtime": false,
+  "hardware_measured": false,
+  "product_accepted": false
+}

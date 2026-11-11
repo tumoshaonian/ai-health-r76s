@@ -1,0 +1,7 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="健康分析测试（无需设备）" type="FlutterTestConfigType" factoryName="Flutter Test">
+    <option name="testFile" value="$PROJECT_DIR$/test/board_analysis_test.dart" />
+    <option name="useRegexp" value="false" />
+    <method v="2" />
+  </configuration>
+</component>

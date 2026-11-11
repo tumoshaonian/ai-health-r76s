@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0.0",
+  "scope": "formal_ocr_product_acceptance",
+  "provisional_engineering_threshold": {
+    "applies_to": "synthetic_engineering_set_only",
+    "numeric_exact_match_rate_min": 0.98,
+    "unit_exact_match_rate_min": 0.98,
+    "decimal_point_exact_match_rate_min": 0.99,
+    "unconfirmed_handoff_count_max": 0,
+    "privacy_leak_count_max": 0
+  },
+  "product_owner_approved_threshold": null,
+  "medical_or_domain_owner_approved_threshold": null,
+  "required_evidence": [
+    "supported_scope_freeze",
+    "license_audit",
+    "real_product_data_receipts",
+    "annotation_quality",
+    "frozen_candidate",
+    "development_test",
+    "independent_validation",
+    "hospital_template_quality_subgroups",
+    "numeric_decimal_unit_reference_range_metrics",
+    "auto_accept_risk",
+    "human_confirmation_non_bypass",
+    "privacy_review",
+    "security_review",
+    "api_web_acceptance",
+    "health_model_adapter_acceptance",
+    "onnx_alignment",
+    "rknn_conversion",
+    "rk3568_hardware_validation",
+    "stability_test",
+    "release_manifest",
+    "rollback_test",
+    "named_approvals"
+  ],
+  "final_product_acceptance": "BLOCKED",
+  "product_complete": false
+}
+

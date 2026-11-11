@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0.0",
+  "status": "OFFICIAL_MODELS_ARCHIVED_RESEARCH_ONLY_PRODUCT_BLOCKED",
+  "archive_sibling": "官方模型对比实验",
+  "model_root": "artifacts/official_models",
+  "archive_manifest": "OFFICIAL_RESEARCH_ARCHIVE_MANIFEST.json",
+  "archive_manifest_sha256": "1b7affea197a5bdbf0018252e83ea3cb15483b3c69c24be3a0ed10bb35e90fbe",
+  "active_product_tree_model_root_required_absent": true,
+  "product_selected": false,
+  "formal_release_allowed": false,
+  "hardware_measured": false,
+  "purpose": "Reproducible official-model comparison evidence only; never packaged into the active edge product unless a future approved selection gate changes the registry."
+}

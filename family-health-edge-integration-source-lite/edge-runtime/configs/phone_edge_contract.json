@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ENGINEERING_CONTRACT_PRODUCT_BLOCKED",
+  "architecture": {
+    "watch_to_phone": "BLE_VIA_YUCHENG_ANDROID_SDK_2_0",
+    "phone_to_edge": "HOME_WIFI_HTTPS",
+    "edge_to_phone": "HTTPS_AND_WEBSOCKET",
+    "cloud_required_for_core_flow": false
+  },
+  "phone": {
+    "project": "FamilyHealthPhone-main/FamilyHealthPhone-main",
+    "framework": "Flutter",
+    "watch_scan_owner": "PHONE_LOCAL_WATCH_GATEWAY",
+    "watch_gateway_default": "UNAVAILABLE_UNTIL_REAL_SDK_ADAPTER",
+    "simulated_adapter_explicit_only": true,
+    "real_sdk_adapter_implemented": false,
+    "backend_device_scan_allowed": false,
+    "formal_application_id": null,
+    "current_engineering_application_id": "com.example.family_health"
+  },
+  "edge": {
+    "soc": "RK3576",
+    "os_family": "Android",
+    "android_release": "14",
+    "abi": "arm64-v8a",
+    "board_sku": null,
+    "hardware_measured": false,
+    "rknpu_driver": null,
+    "rknn_runtime": null,
+    "runtime_implementation": {
+      "legacy_python_device_service_binding": "127.0.0.1",
+      "phone_lan_https_gateway_implemented": false,
+      "rk3576_android_service_implemented": false,
+      "phone_https_client_implemented": true,
+      "phone_health_client_implemented": true,
+      "phone_ocr_task_client_implemented": true,
+      "phone_asr_stream_client_implemented": true,
+      "phone_connection_ui_implemented": true,
+      "phone_ocr_ui_implemented": true,
+      "phone_health_ui_implemented": true,
+      "phone_health_manual_confirmed_input_implemented": true,
+      "phone_health_watch_automatic_input_implemented": false,
+      "phone_asr_ui_implemented": true,
+      "phone_asr_microphone_pcm16_stream_implemented": true,
+      "phone_asr_confirmation_ui_implemented": true,
+      "phone_client_wired_to_product_ui": true,
+      "production_mock_fallback_allowed": false,
+      "engineering_demo_data_requires_explicit_flag": true
+    }
+  },
+  "network": {
+    "primary_mode": "SAME_HOME_WIFI",
+    "engineering_discovery": "MANUAL_HOST_AND_PORT",
+    "product_discovery_candidates": ["MDNS", "QR_PAIRING"],
+    "rk3576_hotspot": "DEFERRED_FIRMWARE_DEPENDENT",
+    "production_tls_required": true,
+    "cleartext_health_data_allowed": false
+  },
+  "api": {
+    "contract_version": "1.0.0",
+    "health": "/v1/health/evaluate",
+    "ocr": "/v1/ocr/tasks",
+    "asr": "/v1/asr/stream",
+    "member_scoped_auth_required": true,
+    "health_evaluation_member_scope_enforced": true,
+    "idempotency_required_for_writes": true
+  },
+  "simulation": {
+    "synthetic_watch_data_allowed": true,
+    "pc_edge_substitute_allowed": true,
+    "counts_as_ble_acceptance": false,
+    "counts_as_rk3576_acceptance": false,
+    "counts_as_product_acceptance": false
+  },
+  "formal_release_allowed": false,
+  "blocking_reasons": [
+    "watch_model_and_firmware_unknown",
+    "real_watch_not_available",
+    "rk3576_board_not_available",
+    "rk3576_runtime_not_frozen",
+    "formal_application_id_not_frozen",
+    "product_auth_and_pairing_not_implemented",
+    "release_signing_not_configured",
+    "real_vendor_watch_adapter_not_integrated",
+    "rk3576_authenticated_https_listener_not_implemented"
+  ]
+}

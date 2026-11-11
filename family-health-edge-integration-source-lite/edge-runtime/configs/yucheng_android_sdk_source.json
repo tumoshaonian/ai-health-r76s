@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "status": "LOCAL_SNAPSHOT_HASH_FROZEN_PRODUCT_BLOCKED",
+  "source": {
+    "repository": "https://gitee.com/yucheng_3/android-sdk-2.0",
+    "branch": "master",
+    "observed_commit_short": "1c5fcc5",
+    "observed_commit_full": "1c5fcc54d2ee722abb95a6eaa6b9439d7107f769",
+    "tag": null,
+    "release": null,
+    "immutable_reference": true,
+    "local_checkout": "vendor/yucheng/android-sdk-2.0-master",
+    "archive_path": "vendor/yucheng/android-sdk-2.0-master.zip",
+    "archive_sha256": "46c3cf89665f8301fe6b1c909abe4a614279abc1b154a00f2d75a7009b6c3039"
+  },
+  "sdk": {
+    "generation_label": "Android SDK 2.0",
+    "core_aar": "vendor/yucheng/android-sdk-2.0-master/插件/libs/ycbtsdk-release-4.0.11.aar",
+    "core_aar_version": "4.0.11",
+    "core_aar_sha256": "2251c25762d7e94c911c4a321b21feed6fd5675464f87fdc83403a90a9ef64b3",
+    "android_studio_reference": "Iguana 2023.2.1 Patch 1"
+  },
+  "target": {
+    "runs_on": "ANDROID_PHONE_APP",
+    "connects_to": "YUCHENG_WATCH_OVER_BLE",
+    "does_not_run_on_rk3576_edge_service": true
+  },
+  "license": {
+    "repository_license": "MulanPSL-2.0",
+    "embedded_binary_redistribution_approved": false,
+    "commercial_review_required": true
+  },
+  "product_use_allowed": false,
+  "blocking_reasons": [
+    "upstream_has_no_tag_or_release",
+    "embedded_binary_redistribution_not_approved",
+    "watch_model_and_firmware_unknown"
+  ]
+}

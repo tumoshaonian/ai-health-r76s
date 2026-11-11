@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=75", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "family-health-risk-model"
+version = "0.1.0"
+description = "Auditable engineering baseline for a family health risk assessment model."
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "fastapi>=0.115,<1",
+  "joblib>=1.4,<2",
+  "numpy>=2.0,<3",
+  "onnx>=1.17,<2",
+  "onnxmltools>=1.16,<2",
+  "onnxruntime>=1.20,<2",
+  "onnxscript>=0.7,<1",
+  "openpyxl>=3.1,<4",
+  "pandas>=2.2,<3",
+  "pydantic>=2.9,<3",
+  "pyreadstat>=1.2,<2",
+  "scikit-learn>=1.6,<2",
+  "skl2onnx>=1.18,<2",
+  "torch>=2.13,<2.14",
+  "uvicorn>=0.32,<1",
+  "xgboost>=2.1,<4",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3,<9",
+  "ruff>=0.9,<1",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q -p no:cacheprovider"
+filterwarnings = [
+  "ignore:Setting the shape on a NumPy array has been deprecated:DeprecationWarning:joblib.numpy_pickle",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"

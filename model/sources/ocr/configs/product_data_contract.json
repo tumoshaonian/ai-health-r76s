@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "scope": "commercially_authorized_real_deidentified_examination_reports",
+  "authoritative_receipt_schema": "configs/dataset_receipt.schema.json",
+  "receipt_required_fields": [
+    "dataset_id",
+    "provider",
+    "report_types",
+    "institution_scope",
+    "date_range",
+    "sample_count",
+    "files",
+    "annotation_files",
+    "deidentified",
+    "synthetic",
+    "source_classification",
+    "commercial_product_development_allowed",
+    "training_or_finetuning_allowed",
+    "validation_allowed",
+    "derivative_model_deployment_allowed",
+    "model_weight_retention_allowed",
+    "data_retention_and_deletion",
+    "geographic_and_purpose_restrictions",
+    "legal_or_responsible_approval",
+    "medical_or_business_approval",
+    "split_manifest",
+    "independent_validation_frozen"
+  ],
+  "permanently_excluded_datasets": ["CHARLS"],
+  "required_splits": ["development", "development_test", "independent_validation"],
+  "entity_isolation": {
+    "person_across_splits_forbidden": true,
+    "report_or_augmentation_group_across_splits_forbidden": true,
+    "independent_validation_tuning_forbidden": true
+  },
+  "quarantine_on_failure": true,
+  "product_data_ready": false,
+  "formal_training_started": false
+}

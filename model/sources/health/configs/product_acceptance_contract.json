@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.5.0",
+  "scope": "商业授权中国目标人群正式上线模型",
+  "required_tasks": [
+    "ht",
+    "dm",
+    "heart",
+    "stroke"
+  ],
+  "required_checks": [
+    "post_selection_validation_bound_and_unchanged",
+    "commercial_training_and_deployment_rights",
+    "dataset_hashes_verified",
+    "person_level_no_leakage",
+    "label_definitions_approved",
+    "simple_baseline_completed",
+    "formal_model_completed",
+    "independent_test_completed",
+    "external_or_temporal_validation_completed",
+    "calibration_completed",
+    "robustness_completed",
+    "fairness_completed",
+    "explainability_completed",
+    "ood_and_rejection_completed",
+    "onnx_alignment_completed",
+    "api_validation_completed",
+    "rk3568_hardware_validation_completed",
+    "privacy_and_security_review_completed",
+    "medical_disclaimer_present",
+    "no_fabricated_data_authorization_or_metrics"
+  ],
+  "required_artifact_roles": [
+    "product_model_report",
+    "external_validation_report",
+    "calibration_report",
+    "robustness_and_fairness_report",
+    "explainability_and_ood_report",
+    "onnx_alignment_report",
+    "api_validation_report",
+    "privacy_security_review",
+    "medical_review",
+    "rk3568_hardware_validation_report"
+  ],
+  "artifact_item_required_fields": [
+    "role",
+    "path",
+    "sha256",
+    "scope",
+    "product_evidence"
+  ],
+  "required_upstream_binding_fields": [
+    "post_selection_validation",
+    "post_selection_validation_sha256",
+    "post_selection_evidence_report",
+    "post_selection_evidence_report_sha256",
+    "post_selection_approval",
+    "post_selection_approval_sha256",
+    "product_onnx_manifest",
+    "product_onnx_manifest_sha256",
+    "product_api_smoke_report",
+    "product_api_smoke_report_sha256",
+    "rk3568_validation_report",
+    "rk3568_validation_report_sha256"
+  ],
+  "post_selection_validation_path": "reports/post_selection_validation.json",
+  "unique_artifact_roles_required": true,
+  "unique_artifact_paths_required": true,
+  "forbidden_artifact_path_markers": [
+    "synthetic",
+    "synthetic_demo",
+    "nhanes",
+    "engineering_baseline",
+    "engineering_baselines",
+    "engineering_nhanes"
+  ]
+}

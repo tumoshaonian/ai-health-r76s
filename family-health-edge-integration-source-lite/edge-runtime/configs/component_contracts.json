@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0.0",
+  "component_contract_version": "1.0.0",
+  "status": "ENGINEERING_CONTRACT_FROZEN_PRODUCT_APPROVAL_PENDING",
+  "transport": {
+    "allowed": ["unix_domain_socket", "loopback_tcp"],
+    "external_bind_allowed": false,
+    "network_model_download_allowed": false,
+    "request_timeout_required": true,
+    "process_isolation_required_for_native_models": true
+  },
+  "process_supervisor": {
+    "implementation": "integration_adapter/supervisor.py",
+    "protocol": "single_json_line_over_stdio",
+    "shell_allowed": false,
+    "secret_environment_inheritance_allowed": false,
+    "bounded_request_bytes": 12582912,
+    "bounded_response_bytes": 524288,
+    "engineering_test_worker_available": true,
+    "engineering_asr_worker_registered": true,
+    "engineering_asr_worker_implementation": "asr_runtime/worker.py",
+    "engineering_runtime_bootstrap": "device_service/runtime_bootstrap.py",
+    "backend_registry": "model_registry/backend_registry.json",
+    "backend_selection": "configs/runtime_backend_selection.json",
+    "registered_backend_count": 5,
+    "engineering_selectable_backend_count": 1,
+    "silent_backend_fallback_allowed": false,
+    "device_service_backend_registry_integrated": true,
+    "engineering_ocr_worker_registered": true,
+    "engineering_ocr_worker_implementation": "ocr_runtime/rknn_worker.py",
+    "product_native_workers_registered": false,
+    "hardware_measured": false
+  },
+  "limits_scope": "ENGINEERING_SAFETY_LIMITS_NOT_PRODUCT_ACCEPTANCE_THRESHOLDS",
+  "product_threshold_approved": false,
+  "components": {
+    "health": {
+      "required_contract_major": 1,
+      "required_capabilities": ["health_attention", "local_only"],
+      "process_isolation_required": false,
+      "max_inflight_requests": 4,
+      "operation_timeout_seconds": 2,
+      "failure_mode": "return_fixed_error_without_disease_probability"
+    },
+    "ocr": {
+      "required_contract_major": 1,
+      "required_capabilities": ["confirmation_required", "local_only", "ocr_task"],
+      "process_isolation_required": true,
+      "max_inflight_requests": 1,
+      "operation_timeout_seconds": 30,
+      "circuit_failure_threshold": 3,
+      "circuit_recovery_seconds": 30,
+      "failure_mode": "cancel_pending_task_and_require_manual_entry"
+    },
+    "asr": {
+      "required_contract_major": 1,
+      "required_capabilities": ["asr_stream", "confirmation_required", "local_only", "raw_audio_memory_only"],
+      "process_isolation_required": true,
+      "max_inflight_requests": 1,
+      "operation_timeout_seconds": 10,
+      "circuit_failure_threshold": 3,
+      "circuit_recovery_seconds": 30,
+      "failure_mode": "cancel_stream_discard_pcm_and_allow_manual_entry"
+    }
+  },
+  "compatibility": {
+    "breaking_change_requires_new_api_major": true,
+    "unknown_required_capability_is_rejected": true,
+    "missing_or_invalid_model_hash_is_rejected_for_product_release": true
+  },
+  "restart_policy": {
+    "native_runtime_restart_isolated_from_device_service": true,
+    "bounded_restart_backoff_required": true,
+    "repeated_failure_opens_circuit": true,
+    "device_service_must_remain_available_when_one_model_fails": true
+  }
+}

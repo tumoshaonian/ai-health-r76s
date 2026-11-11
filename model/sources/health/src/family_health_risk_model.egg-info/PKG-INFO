@@ -1,0 +1,20 @@
+Metadata-Version: 2.4
+Name: family-health-risk-model
+Version: 0.1.0
+Summary: Auditable engineering baseline for a family health risk assessment model.
+Requires-Python: <3.13,>=3.12
+Requires-Dist: fastapi<1,>=0.115
+Requires-Dist: joblib<2,>=1.4
+Requires-Dist: numpy<3,>=2.0
+Requires-Dist: onnx<2,>=1.17
+Requires-Dist: onnxruntime<2,>=1.20
+Requires-Dist: pandas<3,>=2.2
+Requires-Dist: pydantic<3,>=2.9
+Requires-Dist: pyreadstat<2,>=1.2
+Requires-Dist: scikit-learn<2,>=1.6
+Requires-Dist: skl2onnx<2,>=1.18
+Requires-Dist: uvicorn<1,>=0.32
+Requires-Dist: xgboost<4,>=2.1
+Provides-Extra: dev
+Requires-Dist: pytest<9,>=8.3; extra == "dev"
+Requires-Dist: ruff<1,>=0.9; extra == "dev"

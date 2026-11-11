@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0.0",
+  "errors": {
+    "AUTH_REQUIRED": {"http_status": 401, "retryable": false},
+    "AUTH_INVALID": {"http_status": 403, "retryable": false},
+    "INPUT_INVALID": {"http_status": 422, "retryable": false},
+    "INPUT_UNIT_UNSUPPORTED": {"http_status": 422, "retryable": false},
+    "INPUT_OUT_OF_RANGE": {"http_status": 422, "retryable": false},
+    "TASK_NOT_FOUND": {"http_status": 404, "retryable": false},
+    "TASK_EXPIRED": {"http_status": 410, "retryable": false},
+    "TASK_NOT_CONFIRMED": {"http_status": 409, "retryable": false},
+    "TASK_ALREADY_CONFIRMED": {"http_status": 409, "retryable": false},
+    "COMPONENT_NOT_READY": {"http_status": 503, "retryable": true},
+    "COMPONENT_TIMEOUT": {"http_status": 504, "retryable": true},
+    "COMPONENT_BUSY": {"http_status": 503, "retryable": true},
+    "COMPONENT_CIRCUIT_OPEN": {"http_status": 503, "retryable": true},
+    "COMPONENT_CONTRACT_INCOMPATIBLE": {"http_status": 503, "retryable": false},
+    "MODEL_HASH_MISMATCH": {"http_status": 503, "retryable": false},
+    "STORAGE_UNAVAILABLE": {"http_status": 503, "retryable": true},
+    "STORAGE_CONFLICT": {"http_status": 409, "retryable": false},
+    "PRIVACY_POLICY_BLOCKED": {"http_status": 403, "retryable": false},
+    "RELEASE_NOT_APPROVED": {"http_status": 503, "retryable": false},
+    "INTERNAL_ERROR": {"http_status": 500, "retryable": false}
+  }
+}

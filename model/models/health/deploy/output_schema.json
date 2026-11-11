@@ -1,0 +1,16 @@
+{
+  "onnx_output": "class label and uncalibrated probability [N,2]",
+  "calibration": "apply manifest Platt coefficient/intercept to raw probability logit",
+  "threshold": "task-specific Validation-selected value in model_manifest.json",
+  "api_rule_scope": "ENGINEERING_HEURISTIC_NOT_CLINICALLY_VALIDATED_NOT_PRODUCT_MODEL",
+  "api_input_quality": "completeness, provided/missing fields, derived items, and context warnings",
+  "api_dimension_scores": [
+    "metabolic",
+    "cardiovascular",
+    "organ_function",
+    "lifestyle"
+  ],
+  "api_grade": "engineering_A/B/C/D only when required rule inputs exist; otherwise UNAVAILABLE; never a clinical grade",
+  "null_score_policy": "missing clinical or laboratory context remains null and is never treated as normal",
+  "disclaimer": "本结果仅用于健康管理和风险筛查参考，不构成医疗诊断，不能替代医生。"
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0.0",
+  "scope": "formal_immutable_ocr_product_release",
+  "required_fields": [
+    "schema_version",
+    "release_id",
+    "release_status",
+    "created_at",
+    "artifacts",
+    "versions",
+    "data_evidence",
+    "acceptance_evidence",
+    "known_limitations",
+    "rollback_target_release_id",
+    "approvals"
+  ],
+  "release_status": "APPROVED_PRODUCT_RELEASE",
+  "required_artifact_roles": [
+    "onnx_model",
+    "rknn_model",
+    "preprocessing_config",
+    "indicator_dictionary",
+    "dependency_lock"
+  ],
+  "required_acceptance_evidence_roles": [
+    "development_test_report",
+    "independent_validation_report",
+    "privacy_report",
+    "security_report",
+    "onnx_alignment_report",
+    "rknn_conversion_report",
+    "rk3568_report",
+    "stability_report",
+    "final_acceptance_report"
+  ],
+  "required_approval_roles": ["medical", "product", "privacy", "security", "technical"],
+  "approval_required_fields": ["name", "role", "approved_at", "evidence_reference"],
+  "notes": [
+    "Structural validity does not prove that approvals or evidence are genuine.",
+    "Activation also requires every current final acceptance gate to pass.",
+    "No unlisted file is allowed inside an immutable release directory.",
+    "Unit-test packages must never be placed in deploy/releases."
+  ]
+}

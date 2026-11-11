@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0.0",
+  "scope": "商业授权中国目标人群正式模型选择 / 候选阶段 / 非最终产品模型",
+  "required_tasks": [
+    "ht",
+    "dm",
+    "heart",
+    "stroke"
+  ],
+  "allowed_phases": [
+    "BASELINE",
+    "P0",
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "P6",
+    "P7",
+    "P8"
+  ],
+  "required_metrics": [
+    "roc_auc",
+    "pr_auc",
+    "f1",
+    "balanced_accuracy",
+    "sensitivity",
+    "specificity",
+    "brier",
+    "ece",
+    "threshold",
+    "n",
+    "positive"
+  ],
+  "primary_metrics_allowed": [
+    "roc_auc",
+    "pr_auc"
+  ],
+  "required_checks": [
+    "candidate_integrity_pass",
+    "simple_baseline_retrained",
+    "paired_bootstrap_1000_completed",
+    "calibration_comparison_completed",
+    "subgroup_noninferiority_completed",
+    "missingness_robustness_completed",
+    "explainability_reviewed",
+    "ood_and_rejection_reviewed",
+    "onnx_deployability_feasible",
+    "complexity_justified",
+    "medical_selection_review_complete",
+    "test_set_not_used_for_tuning",
+    "no_fabricated_data_authorization_or_metrics"
+  ],
+  "required_task_artifact_roles": [
+    "model_checkpoint",
+    "prediction_evidence",
+    "evaluation_report"
+  ],
+  "forbidden_artifact_path_markers": [
+    "synthetic",
+    "synthetic_demo",
+    "nhanes",
+    "engineering_baseline",
+    "engineering_baselines",
+    "engineering_nhanes",
+    "templates"
+  ]
+}

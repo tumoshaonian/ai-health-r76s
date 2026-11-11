@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.2.0",
+  "scope": "商业授权中国目标人群正式模型 / 上线前验证候选 / 非最终上线批准",
+  "required_tasks": [
+    "ht",
+    "dm",
+    "heart",
+    "stroke"
+  ],
+  "required_metrics": [
+    "roc_auc",
+    "pr_auc",
+    "sensitivity",
+    "specificity",
+    "brier",
+    "ece",
+    "n",
+    "positive"
+  ],
+  "required_interval_metrics": [
+    "roc_auc",
+    "pr_auc",
+    "sensitivity",
+    "specificity",
+    "brier",
+    "ece"
+  ],
+  "required_checks": [
+    "selection_binding_verified",
+    "product_onnx_manifest_binding_verified",
+    "product_candidate_api_smoke_binding_verified",
+    "independent_validation_complete",
+    "bootstrap_1000_complete",
+    "calibration_complete",
+    "robustness_complete",
+    "fairness_complete",
+    "explainability_complete",
+    "ood_rejection_complete",
+    "onnx_checker_complete",
+    "onnx_runtime_alignment_complete",
+    "api_smoke_complete",
+    "medical_error_review_complete",
+    "privacy_security_review_complete",
+    "test_set_not_used_for_tuning",
+    "no_fabricated_data_authorization_or_metrics"
+  ],
+  "required_task_artifact_roles": [
+    "selected_checkpoint",
+    "independent_predictions",
+    "independent_validation_report",
+    "calibration_report",
+    "robustness_report",
+    "fairness_report",
+    "explainability_report",
+    "ood_rejection_report",
+    "onnx_model",
+    "onnx_alignment_report"
+  ],
+  "required_global_artifact_roles": [
+    "api_smoke_report",
+    "medical_error_review",
+    "privacy_security_review"
+  ],
+  "forbidden_artifact_path_markers": [
+    "synthetic",
+    "synthetic_demo",
+    "nhanes",
+    "engineering_baseline",
+    "engineering_baselines",
+    "engineering_nhanes",
+    "templates"
+  ]
+}

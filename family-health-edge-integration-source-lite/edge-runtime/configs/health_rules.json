@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0.0",
+  "rule_version": "health-management-reference-and-trend-v0.1",
+  "approval_status": "PENDING_NAMED_PRODUCT_AND_DOMAIN_REVIEW",
+  "scope": "ENGINEERING_CANDIDATE_NON_DIAGNOSTIC",
+  "reference_comparison": {
+    "enabled": true,
+    "source": "reference interval supplied with the confirmed measurement",
+    "medical_diagnosis": false
+  },
+  "metrics": {
+    "systolic_blood_pressure": {
+      "canonical_unit": "mmHg",
+      "conversions": {},
+      "max_age_days": 30,
+      "trend": {"minimum_history": 3, "relative_change_threshold": null}
+    },
+    "diastolic_blood_pressure": {
+      "canonical_unit": "mmHg",
+      "conversions": {},
+      "max_age_days": 30,
+      "trend": {"minimum_history": 3, "relative_change_threshold": null}
+    },
+    "fasting_glucose": {
+      "canonical_unit": "mmol/L",
+      "conversions": {
+        "mg/dL": {"multiply": 0.0555, "add": 0.0}
+      },
+      "max_age_days": 180,
+      "trend": {"minimum_history": 3, "relative_change_threshold": null}
+    },
+    "hba1c": {
+      "canonical_unit": "%",
+      "conversions": {},
+      "max_age_days": 180,
+      "trend": {"minimum_history": 3, "relative_change_threshold": null}
+    },
+    "heart_rate": {
+      "canonical_unit": "bpm",
+      "conversions": {},
+      "max_age_days": 30,
+      "trend": {"minimum_history": 3, "relative_change_threshold": null}
+    },
+    "weight": {
+      "canonical_unit": "kg",
+      "conversions": {
+        "lb": {"multiply": 0.45359237, "add": 0.0}
+      },
+      "max_age_days": 30,
+      "trend": {"minimum_history": 3, "relative_change_threshold": null}
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0.0",
+  "contract_version": "1.0.0",
+  "approval_status": "PENDING_CROSS_TEAM_APPROVAL",
+  "bind_scope": "loopback_only",
+  "authentication": "member_scoped_runtime_bearer_token",
+  "endpoints": [
+    {"method": "GET", "path": "/v1/health", "auth": false},
+    {"method": "GET", "path": "/v1/version", "auth": true},
+    {"method": "POST", "path": "/v1/health/evaluate", "auth": true},
+    {"method": "POST", "path": "/v1/ocr/tasks", "auth": true, "requires_confirmation": true, "input": "base64_png_or_jpeg_max_8_mib"},
+    {"method": "GET", "path": "/v1/tasks/{task_id}", "auth": true, "member_header": "X-Edge-Member-Id"},
+    {"method": "DELETE", "path": "/v1/tasks/{task_id}", "auth": true, "member_header": "X-Edge-Member-Id", "idempotent": true},
+    {"method": "WEBSOCKET", "path": "/v1/asr/stream", "auth": true, "member_header": "X-Edge-Member-Id", "audio": "16000hz_mono_s16le_max_120s", "requires_confirmation": true},
+    {"method": "POST", "path": "/v1/records/confirm", "auth": true, "idempotent": true},
+    {"method": "GET", "path": "/v1/members/{member_id}/records", "auth": true, "pagination": "cursor", "default_limit": 100, "maximum_limit": 100},
+    {"method": "DELETE", "path": "/v1/members/{member_id}/records/{record_id}", "auth": true, "idempotent": true},
+    {"method": "POST", "path": "/v1/members/{member_id}/records/{record_id}/correct", "auth": true},
+    {"method": "POST", "path": "/v1/members/{member_id}/withdraw-consent", "auth": true, "requires_explicit_confirmation": true}
+  ],
+  "invariants": {
+    "ocr_confirmation_required": true,
+    "asr_confirmation_required": true,
+    "write_before_confirmation": false,
+    "health_disease_probability_allowed": false,
+    "raw_audio_persisted": false,
+    "raw_report_uploaded": false
+    ,"member_scope_authorization_required": true
+    ,"pending_ocr_asr_result_persisted": false
+  }
+}

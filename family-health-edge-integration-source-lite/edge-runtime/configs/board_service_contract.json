@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0.0",
+  "contract_version": "2.1.0",
+  "architecture": {
+    "watch_owner": "ANDROID_BOARD_ONLY",
+    "phone_role": "FUTURE_HTTPS_WSS_CLIENT",
+    "tv_role": "FUTURE_HTTPS_WSS_CLIENT",
+    "cloud_required": false,
+    "deprecated_backend": "ai-heathapp"
+  },
+  "implementation": {
+    "shared_core": "android_app/board-core",
+    "native_host": "RETIRED: android_app/board-host",
+    "shared_android_service": "android_app/android/app/src/main/kotlin/com/familyhealth/edge/family_health_edge_android",
+    "sdk_root": "vendor-yucheng-sdk2",
+    "sdk_core_version": "4.0.11",
+    "port": 18100,
+    "tls_required": true,
+    "active_metrics": [
+      "blood_glucose_vendor",
+      "blood_oxygen",
+      "calories",
+      "deep_sleep_seconds",
+      "diastolic_blood_pressure",
+      "distance",
+      "heart_rate",
+      "hrv",
+      "light_sleep_seconds",
+      "rem_sleep_seconds",
+      "respiration_rate",
+      "sdk_record",
+      "steps",
+      "systolic_blood_pressure",
+      "temperature_fraction",
+      "temperature_integer"
+    ],
+    "historical_sync_destructive": false,
+    "continuous_capture_requires_explicit_grant": true,
+    "unconfirmed_storage": "MEMORY_ONLY_15_MINUTES_MAX_1000",
+    "commands": "PROCESS_LOCAL_LAST_100",
+    "event_transport": [
+      "HTTPS_CURSOR_REPLAY",
+      "WSS"
+    ],
+    "application_entry": "android_app (Flutter), android_app/android/app (sole Android app)",
+    "analysis": "Original Dart health_rules.dart via service-owned isolate; POST member reports is the unified persisted report/suggestions entry",
+    "analysis_rule_metrics": [
+      "heart_rate",
+      "systolic_blood_pressure",
+      "diastolic_blood_pressure"
+    ],
+    "unit_policy": "Unknown vendor units remain vendor_defined, unsupported analysis metrics explicitly listed",
+    "application_id": "com.familyhealth.edge.terminal",
+    "sdk_history_types": [
+      "heart",
+      "sport",
+      "sleep",
+      "blood",
+      "combined",
+      "blood_oxygen",
+      "temperature",
+      "comprehensive",
+      "sport_mode",
+      "body"
+    ],
+    "raw_sdk_fields": "Preserved in encrypted confirmed records as sdk_payload and callback-keyed sdk_payloads; unmapped SDK records have value=null",
+    "refresh": "POST members/{member_id}/refresh invokes SDK sync; GET refreshes/{refresh_id} exposes actual command result, partial failure and pending confirmation; same-device requests coalesce",
+    "household": {
+      "family_id": "stable terminal ID for this one-household Android terminal",
+      "read_scope": "whole family for ordinary members and administrators",
+      "profile_and_role_write": "administrators only",
+      "administrator_limit": null,
+      "last_administrator_protected": true,
+      "identity": "account_id separate from optional member_id; roles resolved from database each request",
+      "archive": "retain existing measurements; stop device binding/capture and member-linked accounts"
+    },
+    "reports": {
+      "immutable": true,
+      "types": [
+        "basic",
+        "weekly",
+        "special",
+        "comparison",
+        "monthly"
+      ],
+      "original_rules_unchanged": true,
+      "profile_context_used_by_current_rules": false,
+      "medical_history_used_by_current_rules": false,
+      "fabricated_scores": false,
+      "alerts": "persisted/deduplicated from real rules when reports are generated; read/ignore is household shared"
+    },
+    "sdk_hardware_support_verified": false,
+    "headless": {
+      "api_source_implemented": true,
+      "api_reference": "docs/APP_TV_API_REFERENCE_2.1.md",
+      "new_http_operations": 8,
+      "discovery_type": "_family-health._tcp.",
+      "access_token_days": 30,
+      "refresh_token_rolling_days": 180,
+      "credential_replay_seconds": 120,
+      "wifi_requires_system_provisioning": true,
+      "wifi_hardware_verified": false,
+      "recovery_entry": "DUMP-permission-protected USB broadcast; 5-minute window",
+      "current_yucheng_adapter_capacity": 1,
+      "concurrent_multi_watch_implemented": false
+    }
+  },
+  "status": {
+    "source_implemented": true,
+    "user_verified_original_sdk_on_board": true,
+    "candidate_apk_executed_on_board": false,
+    "app_integrated": false,
+    "tv_integrated": false,
+    "product_release_allowed": false
+  },
+  "acceptance_scope": "Host/Android emulator and APK engineering checks remain separate from real R76S and watch acceptance. Existing lab data is retained. APP/TV business integration remains deferred."
+}

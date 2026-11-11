@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ENGINEERING_SHADOW_ONLY",
+  "enabled_for_product": false,
+  "expose_disease_probability": false,
+  "backend": "onnxruntime_cpu",
+  "target_family": ["rk3566", "rk3568"],
+  "target_device_validated": false,
+  "rknn_conversion_applicable": false,
+  "tasks": ["dm", "ht"],
+  "health_project": "../健康模型/health-risk-model",
+  "runtime": "../健康模型/health-risk-model/src/health_model/china_public_runtime.py",
+  "runtime_sha256": "1c44a3dba4072a1f0d2516368affa883f18849a593d8b2b52295696401402503",
+  "manifest": "../健康模型/health-risk-model/deploy/china_public_engineering/20260831T230150+0800/model_manifest.json",
+  "manifest_sha256": "a12cd69d90ff5f145e0e4580304ca42182213a91f2db7ad422927abe533c7648",
+  "training_report": "../健康模型/health-risk-model/reports/china_public_engineering_latest.json",
+  "training_report_sha256": "9bdc8b866dcfcdbcc20bf6ae7c4b6f9286d0a617d2cec17e438ed43f6cdbaaf0",
+  "data_manifest": "../健康模型/health-risk-model/reports/china_public_data_manifest.json",
+  "data_manifest_sha256": "3715ba1488a805303284e46784bcb7cbd3a3a373872bc4d134e04da8c52cdd54",
+  "benchmark_report": "../健康模型/health-risk-model/reports/china_public_edge_benchmark_latest.json",
+  "benchmark_report_sha256": "0338b680575fa7d1d1dcf605fa773d2236532baa821af4f8a83d034409e04744",
+  "models": {
+    "dm": "d6a2108173c9ffdb9aedf7ee32fac4c177fcb47bd0757d7bd69822c1b6b689d2",
+    "ht": "eb7e52091ad669af867d598716863df5704b62f9064b8bf55797085f86d42835"
+  },
+  "training_lineage": {
+    "dm": {
+      "candidate_id": "rich_healthcare_diabetes_dryad",
+      "raw_input_key": "rich_diabetes",
+      "intended_engineering_task": "incident_diabetes_warning"
+    },
+    "ht": {
+      "candidate_id": "sua_cvd_risk_factors_dryad",
+      "raw_input_key": "hangzhou_cvd_risk",
+      "intended_engineering_task": "next_visit_incident_hypertension_warning"
+    }
+  },
+  "release_policy": "not_in_formal_release_until_named_approval_and_target_device_acceptance"
+}

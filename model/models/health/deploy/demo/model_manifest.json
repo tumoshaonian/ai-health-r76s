@@ -1,0 +1,34 @@
+{
+  "scope": "SYNTHETIC_DEMO_ONLY / AI模拟数据 / 非真实人群 / 非产品模型",
+  "population_profile": "CN_PUBLIC_AGGREGATE_CONSTRAINED_DEMO_2020",
+  "product_model": false,
+  "synthetic_data": true,
+  "eligible_for_product_training": false,
+  "models": [
+    {
+      "task": "ht",
+      "checkpoint": "checkpoints/synthetic_demo/ht.joblib",
+      "sha256": "4de981167b8293c7c84c49a4b4c66eb0054dd6670eb356cda41cb30b78ccb9f2",
+      "version": "synthetic-demo-cn-aggregate-v2"
+    },
+    {
+      "task": "dm",
+      "checkpoint": "checkpoints/synthetic_demo/dm.joblib",
+      "sha256": "50ea4d03402fae644452879d818ca58b618919777853f3f4182af683640d111d",
+      "version": "synthetic-demo-cn-aggregate-v2"
+    },
+    {
+      "task": "heart",
+      "checkpoint": "checkpoints/synthetic_demo/heart.joblib",
+      "sha256": "c9dfa2239b309535c4ff7f19f3d7c4abcc8148524b5aedaedf53217826b13c14",
+      "version": "synthetic-demo-cn-aggregate-v2"
+    },
+    {
+      "task": "stroke",
+      "checkpoint": "checkpoints/synthetic_demo/stroke.joblib",
+      "sha256": "a8434126d1aa75f5745ba1b656ebeab25c007d5927080a82f2b948e7978e8428",
+      "version": "synthetic-demo-cn-aggregate-v2"
+    }
+  ],
+  "disclaimer": "本结果仅用于软件演示。输入数据、标签和风险关系均由程序模拟，仅受公开中国人群汇总统计约束，不代表真实个体联合分布、中国人群模型性能或医学结论，不得用于医疗决策。"
+}

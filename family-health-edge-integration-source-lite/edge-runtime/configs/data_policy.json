@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0.0",
+  "charls": {
+    "status": "PERMANENTLY_EXCLUDED",
+    "apply_for_access": false,
+    "download": false,
+    "train": false,
+    "release_inclusion": false
+  },
+  "nhanes": {
+    "engineering_baseline_allowed": true,
+    "china_product_model_evidence_allowed": false,
+    "release_model_training_evidence_allowed": false
+  },
+  "synthetic_data": {
+    "demo_and_pipeline_test_allowed": true,
+    "formal_training_evidence_allowed": false,
+    "independent_acceptance_evidence_allowed": false
+  },
+  "china_target_population_commercial_data": {
+    "available": false,
+    "license_audit_complete": false,
+    "independent_validation_available": false
+  },
+  "public_dataset_search": {
+    "audit_date": "2026-09-23",
+    "candidate_registry": "configs/public_dataset_candidates.json",
+    "selected_engineering_pilot": "mozilla_common_voice_27_zh_cn",
+    "selected_product_dataset": null,
+    "downloaded_dataset_count": 2,
+    "product_data_gap_closed": false
+  }
+}

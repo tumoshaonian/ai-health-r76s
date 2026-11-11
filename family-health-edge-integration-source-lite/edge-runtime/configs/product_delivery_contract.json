@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0.0",
+  "status": "ANDROID_MIGRATION_PRODUCT_BLOCKED",
+  "deployment_mode": "PHYSICAL_ANDROID_EDGE_PRODUCT",
+  "target_soc": "RK3576",
+  "target_abi": "arm64-v8a",
+  "target_board_sku": null,
+  "android_application_id": "com.familyhealth.edge.terminal",
+  "compile_sdk": 35,
+  "target_sdk": 35,
+  "min_sdk": 26,
+  "self_contained_android_release_required": true,
+  "clean_device_install_required": true,
+  "offline_core_operation_required": true,
+  "product_integration_contract_required": true,
+  "model_module_independent_of_demo": true,
+  "unified_demo_in_release": false,
+  "first_boot_network_model_download_allowed": false,
+  "developer_workstation_required_at_runtime": false,
+  "global_python_required_at_runtime": false,
+  "linux_service_runtime_allowed": false,
+  "debug_signing_allowed_for_release": false,
+  "root_or_system_app_assumed": false,
+  "release_artifact": {
+    "format": "APK_OR_VENDOR_SYSTEM_IMAGE_PAYLOAD",
+    "arm64_v8a_only": true,
+    "release_keystore_required": true,
+    "signed_manifest_required": true,
+    "sbom_required": true,
+    "third_party_notices_required": true
+  },
+  "lifecycle": {
+    "android_process_managed": true,
+    "foreground_service_requires_user_visible_notification": true,
+    "boot_autostart_requires_vendor_approval": true,
+    "silent_install_requires_vendor_approval": true
+  },
+  "ota": {
+    "company_controlled_artifact_repository_required": true,
+    "signed_online_updates": true,
+    "signed_offline_updates": true,
+    "staged_rollout_required": true,
+    "pause_and_revoke_required": true,
+    "cross_sku_rejection_required": true
+  },
+  "privacy": {
+    "raw_report_upload_default": false,
+    "raw_ocr_text_upload_default": false,
+    "raw_audio_upload_default": false,
+    "raw_watch_health_upload_default": false,
+    "health_value_logging_allowed": false,
+    "android_backup_allowed": false,
+    "cleartext_network_allowed": false,
+    "cloud_sync_requires_separate_gate": true
+  },
+  "required_release_contents": [
+    "signed_apk_or_vendor_payload",
+    "arm64_v8a_native_libraries",
+    "models",
+    "configs",
+    "database_migrations",
+    "licenses",
+    "sbom",
+    "acceptance_reports",
+    "signatures"
+  ],
+  "required_runtime_components": [
+    "watch_adapter",
+    "health_runtime",
+    "ocr_runtime",
+    "asr_runtime",
+    "encrypted_local_repository",
+    "update_client"
+  ],
+  "formal_release_allowed": false,
+  "blocking_reasons": [
+    "android_board_not_connected",
+    "rk3576_rknpu_and_rknn_runtime_not_frozen",
+    "android_build_fingerprint_not_frozen",
+    "wearable_binary_redistribution_rights_unknown",
+    "three_model_android_runtime_not_complete",
+    "release_signing_not_configured",
+    "target_device_acceptance_not_complete",
+    "external_product_gates_not_complete"
+  ]
+}

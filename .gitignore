@@ -1,0 +1,52 @@
+# Local build and editor state
+**/build/
+**/.build/
+**/.dart_tool/
+**/.gradle/
+**/.kotlin/
+**/.cxx/
+**/.idea/
+**/.flutter-plugins-dependencies
+**/local.properties
+*.iml
+*.class
+*.log
+*.hprof
+
+# Python environments and caches
+**/.venv*/
+**/venv*/
+**/__pycache__/
+**/.pytest_cache/
+*.py[cod]
+
+# Installation packages, local evidence and backups
+*.apk
+*.aab
+*.zip
+*.7z
+*.rar
+**/acceptance/
+**/deliverables/
+**/backups/
+**/reports/
+**/artifacts/
+**/.artifact-work/
+
+# Device data and credentials
+.env
+.env.*
+!.env.example
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.key
+*.pem
+*.jks
+*.keystore
+*.p12
+*.pfx
+factory-label.json
+**/private/

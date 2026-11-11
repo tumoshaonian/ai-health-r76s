@@ -1,0 +1,36 @@
+# Local secrets
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+
+# Flutter / Android build state
+**/.dart_tool/
+**/.gradle/
+**/.idea/
+**/build/
+**/.flutter-plugins-dependencies
+*.apk
+*.aab
+
+# Python state
+**/.venv*/
+**/venv*/
+**/__pycache__/
+**/.pytest_cache/
+*.py[cod]
+
+# Generated data and reports
+**/reports/
+**/.artifact-work/
+**/artifacts/
+**/vendor/
+*.zip
+*.7z
+*.rar
+*.log
+

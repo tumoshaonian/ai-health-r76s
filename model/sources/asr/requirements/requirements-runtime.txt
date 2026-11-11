@@ -1,0 +1,15 @@
+sherpa-onnx==1.13.4
+numpy
+scipy
+soundfile
+sounddevice
+fastapi
+uvicorn[standard]
+websockets
+pydantic
+requests
+pyyaml
+psutil
+rapidfuzz
+pytest
+httpx2

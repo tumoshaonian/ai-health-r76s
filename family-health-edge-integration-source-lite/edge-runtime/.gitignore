@@ -1,0 +1,14 @@
+.venv-edge/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+artifacts/device_runs/
+release/staging/
+reports/private/
+evidence/acceptance/
+evidence/approvals/
+*.db
+*.db-wal
+*.db-shm
+*.key

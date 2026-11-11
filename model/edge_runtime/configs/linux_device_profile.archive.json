@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0.0",
+  "archived_at": "2026-10-10T00:00:00+08:00",
+  "archive_reason": "Active product target changed from ARM64 Linux to Android on RK3566.",
+  "target": {"soc": "RK3566", "architecture": "aarch64", "ram_mib": 4096, "os": "ARM64 Linux"},
+  "hardware_measured": false,
+  "simulated": false,
+  "device_connected": false,
+  "system_image": null,
+  "kernel": null,
+  "rknpu_driver": null,
+  "rknn_runtime": null,
+  "audio_capture_device": null,
+  "audio_playback_device": null,
+  "debug_transport": null,
+  "preflight_report": null,
+  "approval_status": "ARCHIVED_UNVERIFIED_LINUX_TARGET"
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "scope": "authorized_real_rknn_calibration_manifest",
+  "required_fields": [
+    "schema_version",
+    "dataset_id",
+    "dataset_receipt_path",
+    "dataset_receipt_sha256",
+    "onnx_path",
+    "onnx_sha256",
+    "preprocessing_config_path",
+    "preprocessing_config_sha256",
+    "formal_data_used",
+    "synthetic",
+    "product_acceptance_evidence",
+    "selection_method",
+    "approved_minimum_sample_count",
+    "sample_count",
+    "samples",
+    "approved_by"
+  ],
+  "required_sample_fields": ["sample_id", "path", "sha256", "source_report_sha256"],
+  "required_approval_fields": ["name", "role", "approved_at", "evidence_reference"],
+  "required_approval_roles": ["data", "privacy", "technical"],
+  "allowed_sample_extensions": [".png", ".jpg", ".jpeg", ".npy", ".npz", ".bin"],
+  "maximum_sample_bytes": 134217728,
+  "notes": [
+    "Calibration sources must belong to the development split and never independent validation.",
+    "Every derived calibration file is SHA-256 bound and must be under data/processed/rknn_calibration/.",
+    "A structurally valid calibration manifest is not proof of RK3568 validation or final acceptance."
+  ]
+}

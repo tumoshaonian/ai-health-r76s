@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0.0",
+  "status": "DRAFT_EXTERNAL_APPROVAL_REQUIRED",
+  "purpose": "OCR_ASR_BACKEND_SELECTION_NOT_PRODUCT_PERFORMANCE_CLAIM",
+  "product_selection_allowed": false,
+  "winner": null,
+  "candidate_sets": {
+    "ocr": [
+      "ocr_paddle_cpu_ppocrv5",
+      "ocr_rknn_ppocrv4"
+    ],
+    "asr": [
+      "asr_sherpa_cpu_xasr",
+      "asr_rknn_zipformer"
+    ],
+    "conditional_fallbacks": [
+      "asr_rknn_whisper"
+    ]
+  },
+  "data_gates": {
+    "selection_validation": {
+      "manifest_path": null,
+      "manifest_sha256": null,
+      "rights_cleared": false,
+      "approved_by": null,
+      "approved_at": null,
+      "synthetic_data_allowed_for_ranking": false,
+      "same_inputs_for_all_candidates": true,
+      "ocr_split_isolation": [
+        "person",
+        "report_source",
+        "institution_template",
+        "capture_device"
+      ],
+      "asr_split_isolation": [
+        "speaker"
+      ]
+    },
+    "sealed_product_test": {
+      "manifest_path": null,
+      "manifest_sha256": null,
+      "rights_cleared": false,
+      "sealed": false,
+      "selection_use_prohibited": true
+    }
+  },
+  "execution_contract": {
+    "ocr_same_preprocess_boundary": true,
+    "ocr_same_postprocess_scoring": true,
+    "asr_same_audio_and_segmentation": true,
+    "failures_included_in_denominator": true,
+    "host_pc_latency_ranking_allowed": false,
+    "rk3566_performance_ranking_required": true,
+    "real_rk3566_device_profile_sha256": null,
+    "candidate_workers_ready": false
+  },
+  "metrics": {
+    "ocr": [
+      {
+        "name": "field_exact_match",
+        "direction": "higher_is_better",
+        "threshold": null
+      },
+      {
+        "name": "required_field_recall",
+        "direction": "higher_is_better",
+        "threshold": null
+      },
+      {
+        "name": "character_error_rate",
+        "direction": "lower_is_better",
+        "threshold": null
+      },
+      {
+        "name": "rejection_rate",
+        "direction": "report_with_reason",
+        "threshold": null
+      },
+      {
+        "name": "layout_failure_rate",
+        "direction": "lower_is_better",
+        "threshold": null
+      }
+    ],
+    "asr": [
+      {
+        "name": "character_error_rate",
+        "direction": "lower_is_better",
+        "threshold": null
+      },
+      {
+        "name": "insertion_deletion_substitution",
+        "direction": "report_components",
+        "threshold": null
+      },
+      {
+        "name": "health_slot_exact_match",
+        "direction": "higher_is_better",
+        "threshold": null
+      },
+      {
+        "name": "empty_result_rate",
+        "direction": "lower_is_better",
+        "threshold": null
+      },
+      {
+        "name": "failure_rate",
+        "direction": "lower_is_better",
+        "threshold": null
+      }
+    ],
+    "device_common": [
+      {
+        "name": "cold_start_ms",
+        "direction": "lower_is_better",
+        "threshold": null
+      },
+      {
+        "name": "latency_p50_ms",
+        "direction": "lower_is_better",
+        "threshold": null
+      },
+      {
+        "name": "latency_p95_ms",
+        "direction": "lower_is_better",
+        "threshold": null
+      },
+      {
+        "name": "peak_rss_bytes",
+        "direction": "lower_is_better",
+        "threshold": null
+      },
+      {
+        "name": "cpu_npu_utilization",
+        "direction": "report_components",
+        "threshold": null
+      },
+      {
+        "name": "model_bundle_bytes",
+        "direction": "lower_is_better",
+        "threshold": null
+      }
+    ]
+  },
+  "ranking_policy": {
+    "approved_metric_priority": null,
+    "tie_breaker": null,
+    "missing_candidate_result": "NO_PRODUCT_WINNER",
+    "failed_required_gate": "NO_PRODUCT_WINNER",
+    "single_sample_or_synthetic_only": "NO_PRODUCT_WINNER",
+    "selection_validation_can_tune": true,
+    "sealed_product_test_can_tune": false
+  },
+  "approvals": {
+    "metric_thresholds": {
+      "approved": false,
+      "approved_by": null,
+      "approved_at": null
+    },
+    "dataset_and_rights": {
+      "approved": false,
+      "approved_by": null,
+      "approved_at": null
+    },
+    "device_profile": {
+      "approved": false,
+      "approved_by": null,
+      "approved_at": null
+    }
+  }
+}
